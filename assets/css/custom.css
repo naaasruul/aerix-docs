@@ -4,15 +4,15 @@
 
 .doc-shot {
   border-radius: var(--rounded-box, 1rem);
-  border: 1px solid oklch(var(--bc, 0.2 0 0) / 0.12);
-  box-shadow: 0 1px 2px oklch(0 0 0 / 0.06), 0 8px 24px oklch(0 0 0 / 0.08);
+  border: 1px solid rgb(220 38 38 / 0.12);
+  box-shadow: 0 1px 2px rgb(220 38 38 / 0.06), 0 8px 24px rgb(220 38 38 / 0.08);
   overflow: hidden;
-  background: oklch(var(--b1, 1 0 0));
+  background: rgb(220 38 38);
   transition: box-shadow 0.18s ease, transform 0.18s ease;
 }
 
 .doc-shot:hover {
-  box-shadow: 0 2px 4px oklch(0 0 0 / 0.08), 0 16px 32px oklch(0 0 0 / 0.14);
+  box-shadow: 0 2px 4px rgb(220 38 38 / 0.08), 0 16px 32px rgb(220 38 38 / 0.14);
   transform: translateY(-2px);
 }
 
@@ -39,7 +39,7 @@
   align-items: center;
   justify-content: center;
   font-size: 0.95rem;
-  background: oklch(0 0 0 / 0.55);
+  background: rgb(220 38 38 / 0.55);
   color: white;
   opacity: 0;
   transform: scale(0.85);
@@ -56,7 +56,7 @@
   font-size: 0.8rem;
   line-height: 1.4;
   padding: 0.6rem 0.9rem;
-  border-top: 1px solid oklch(var(--bc, 0.2 0 0) / 0.1);
+  border-top: 1px solid rgb(220 38 38 / 0.1);
   opacity: 0.75;
 }
 
@@ -102,27 +102,27 @@ figure.doc-shot.mb-10 {
   margin-bottom: 0;
   padding: 0.75rem 1rem;
   border-radius: 0.65rem;
-  background: oklch(var(--b1, 1 0 0));
-  border: 1px solid oklch(var(--bc, 0.2 0 0) / 0.08);
+  background: rgb(220 38 38);
+  border: 1px solid rgb(220 38 38 / 0.08);
   line-height: 1.55;
   font-size: 0.925rem;
 }
 
 .field-list b {
   font-weight: 650;
-  color: oklch(var(--p));
+  color: rgb(220 38 38);
   margin-right: 0.15em;
 }
 
 /* ---------- Section rhythm ---------- */
 
 article.space-y-10 > section {
-  border-left: 3px solid oklch(var(--bc, 0.2 0 0) / 0.08);
+  border-left: 3px solid rgb(220 38 38 / 0.08);
   padding-left: 1.25rem;
 }
 
 article.space-y-10 > section:hover {
-  border-left-color: oklch(var(--p) / 0.4);
+  border-left-color: rgb(220 38 38 / 0.4);
 }
 
 article.space-y-10 > section h2 {
@@ -141,8 +141,8 @@ article.space-y-10 > section p.opacity-70 {
 
 #sidebar-nav a.active {
   font-weight: 600;
-  background-color: oklch(var(--p) / 0.12);
-  color: oklch(var(--p));
+  background-color: rgb(220 38 38 / 0.12);
+  color: rgb(220 38 38);
 }
 
 #sidebar-nav .menu-title {

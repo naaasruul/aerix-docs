@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Builder &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Instructor</a></li><li>Course Builder</li></ul></div>
+        <span class="badge badge-secondary badge-outline mb-3">Phase 2 &middot; Instructor</span>
+        <h1 class="text-3xl font-bold mb-2">Course Builder</h1>
+        <p class="opacity-70 mb-8">This is where instructors create and manage their catalog: a course list, a three-step course builder covering basics, curriculum, and additional settings, an AI-assisted description generator, an (currently unlinked but functional) course-bundle manager, and per-course access rules that control who can reach a course and when.</p>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">My Courses List</h2>
+            <p class="opacity-70 mb-3">Shows every course the instructor owns as a card grid, with quick actions into editing, viewing, and access control.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/courses-list.jpg" alt="Instructor My Courses list showing course cards" />
+              <figcaption>My Courses List: card grid with status and category badges.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Create New Course Button:</b> Opens the course builder to start a new course.</li>
+              <li><b>Course Card Image:</b> Featured image of the course, or a default placeholder if none is set.</li>
+              <li><b>Category Badge:</b> Overlay tag showing the course's category.</li>
+              <li><b>Status Badge:</b> Overlay tag reading "Draft," "Pending Approval," or "Published" depending on the course's review state.</li>
+              <li><b>Star Rating:</b> Average rating computed from approved reviews, or a dash if there are none.</li>
+              <li><b>Course Title:</b> Links to the course's public detail page.</li>
+              <li><b>Lesson Count:</b> Total number of lessons across all topics, shown as "N+ Lessons."</li>
+              <li><b>Student Count:</b> Number of approved/completed enrollments.</li>
+              <li><b>Price:</b> Formatted price, or "Free" for free courses.</li>
+              <li><b>Edit Course Button:</b> Opens the course in the course builder.</li>
+              <li><b>View Course Button:</b> Opens the course's public detail page in a new context.</li>
+              <li><b>Access Rules Button:</b> Opens the course-scoped Access Rules screen.</li>
+              <li><b>Empty State:</b> Message shown when the instructor has not created any courses yet.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Builder &mdash; Progress &amp; Navigation</h2>
+            <p class="opacity-70 mb-3">The persistent header and step controls shown across all three course-builder steps.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Builder Title:</b> Reads "Course Builder" when creating, or "Edit Course" when editing an existing course.</li>
+              <li><b>Progress Steps:</b> Three-step indicator &mdash; Basics, Curriculum, Additional &mdash; highlighting the active step.</li>
+              <li><b>Previous Button:</b> Moves back one step; hidden on step 1.</li>
+              <li><b>Next Button:</b> Advances to the next step; on step 3 it relabels to "Save as Draft" and submits the form with a draft status instead.</li>
+              <li><b>Publish Button:</b> Appears only on step 3; submits the form with a published/pending-review status.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Builder &mdash; Step 1: Basics</h2>
+            <p class="opacity-70 mb-3">Captures the course's core identity, media, and pricing.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/course-builder-basics.jpg" alt="Course Builder Step 1 Basics form" />
+              <figcaption>Course Builder &mdash; Step 1: Basics.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Title:</b> Required text field for the course name.</li>
+              <li><b>Description:</b> Rich-text editor (Quill) with a formatting toolbar (paragraph/heading styles, bold, italic, underline, link, alignment, bullet/numbered lists).</li>
+              <li><b>Generate with AI Button:</b> Calls the AI description generator to auto-write a structured HTML description based on the entered title.</li>
+              <li><b>Maximum Student:</b> Number field capping enrollment (ignored when the course is marked Public).</li>
+              <li><b>Difficulty Level:</b> Dropdown &mdash; Beginner, Intermediate, or Advanced.</li>
+              <li><b>Public Course Checkbox:</b> When checked, removes the enrollment cap.</li>
+              <li><b>Visibility:</b> Dropdown &mdash; Public, Private, or Draft.</li>
+              <li><b>Schedule Checkbox:</b> Enables a future publish/availability date.</li>
+              <li><b>Schedule Date &amp; Time:</b> Date-time picker, shown only when Schedule is enabled.</li>
+              <li><b>Featured Image:</b> Image upload with click-to-upload preview.</li>
+              <li><b>Intro Video:</b> Video file upload with preview.</li>
+              <li><b>Pricing Model:</b> Radio choice &mdash; Free or Paid.</li>
+              <li><b>Regular Price / Sale Price:</b> Numeric price fields, shown only when Pricing Model is Paid.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Builder &mdash; Step 2: Curriculum</h2>
+            <p class="opacity-70 mb-3">A dynamic, JavaScript-driven builder for the course's topic/lesson/quiz/assignment structure.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/course-builder-curriculum.jpg" alt="Course Builder Step 2 Curriculum topic and lesson editor" />
+              <figcaption>Course Builder &mdash; Step 2: Curriculum.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Add Topic Button:</b> Appends a new, draggable topic card to the curriculum.</li>
+              <li><b>Topic Card:</b> Draggable container with a Title field, Copy/Delete/Collapse actions, and a Description textarea.</li>
+              <li><b>Add Lesson / Add Quiz / Add Assignment Buttons:</b> Per-topic buttons that append a new content item of that type.</li>
+              <li><b>Lesson Fields:</b> Description, Video Source (URL or Upload radio), Video URL field or a video-file upload dropzone, Duration in minutes, and a "Preview" checkbox marking the lesson viewable without enrollment.</li>
+              <li><b>Quiz Fields:</b> Description, Passing Score (%), Time Limit in minutes, and an "Add Question" button.</li>
+              <li><b>Quiz Question Fields:</b> Question Text, Question Type (Multiple Choice or True/False), and per-option text fields with a radio button marking the correct answer.</li>
+              <li><b>Assignment Fields:</b> Description, Instructions, and an Assignment Files dropzone supporting multiple file uploads with individual removal.</li>
+              <li><b>Content Item Header:</b> Inline-editable title, plus Expand/Collapse and Delete actions, shared by lessons, quizzes, and assignments.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Builder &mdash; Step 3: Additional Settings</h2>
+            <p class="opacity-70 mb-3">Captures discovery metadata used for search and filtering.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Course Tags:</b> Comma-separated text field for search tags.</li>
+              <li><b>Course Category:</b> Dropdown of active course categories.</li>
+              <li><b>Course Language:</b> Dropdown of active course languages, showing native names where set.</li>
+              <li><b>Course Requirements:</b> Textarea listing prerequisites.</li>
+              <li><b>Learning Objectives:</b> Textarea listing what students will learn, one per line.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Bundles</h2>
+            <p class="opacity-70 mb-3">A course-bundling feature reachable at <code>/instructor/bundles</code>; it is fully functional but is not currently linked from the sidebar navigation (the menu entry is present in the code but commented out).</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/bundles.jpg" alt="Course Bundles list" />
+              <figcaption>Course Bundles: list with status and approval badges.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Bundles Table:</b> Lists each bundle with its thumbnail, title, price, number of courses included, active/inactive Status badge, and admin Approval badge (Pending/Approved/Rejected).</li>
+              <li><b>Create Bundle Button:</b> Opens the bundle creation form.</li>
+              <li><b>Bundle Title:</b> Required text field.</li>
+              <li><b>Description:</b> Required rich-text field.</li>
+              <li><b>Price:</b> Required numeric price in the site's configured currency.</li>
+              <li><b>Status:</b> Dropdown &mdash; Active or Inactive.</li>
+              <li><b>Select Courses to Include:</b> Multi-select of the instructor's published courses (minimum 2 required).</li>
+              <li><b>Featured Image:</b> Optional bundle thumbnail upload.</li>
+              <li><b>Edit / Delete Actions:</b> Per-bundle row actions; deleting requires confirmation.</li>
+              <li><b>Approval Notice:</b> Reminder that creating or editing a bundle triggers a new admin approval cycle.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Access Rules</h2>
+            <p class="opacity-70 mb-3">Course-scoped controls (opened via the "Access Rules" button on a course card) for restricting or scheduling who can access a course beyond plain enrollment.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/access-rules.jpg" alt="Course Access Rules screen" />
+              <figcaption>Course Access Rules: audience, window, and priority settings.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Audience:</b> Dropdown choosing who the rule applies to &mdash; All Enrolled Students, Specific Cohort, or Individual Student.</li>
+              <li><b>Cohort:</b> Dropdown of the instructor's cohorts, shown only when Audience is "Specific Cohort."</li>
+              <li><b>Student Email:</b> Email field identifying a single student, shown only when Audience is "Individual Student."</li>
+              <li><b>Opens On / Closes On:</b> Optional date-time fields bounding the access window.</li>
+              <li><b>Drip (days after enrollment):</b> Optional number of days after enrollment before access opens.</li>
+              <li><b>Priority:</b> Numeric value used to resolve conflicts between overlapping rules.</li>
+              <li><b>Add Rule Button:</b> Creates the rule.</li>
+              <li><b>Rules Table:</b> Lists each rule's Audience, access Window, Drip setting, Priority, and Active/Inactive Status.</li>
+              <li><b>Enable / Disable Button:</b> Toggles a rule's active state.</li>
+              <li><b>Delete Button:</b> Removes a rule after confirmation.</li>
+              <li><b>Empty State:</b> Explains that with no rules, any enrolled student has access as usual.</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/instructor/dashboard.html" class="link link-hover opacity-70">&larr; Dashboard &amp; Onboarding</a>
+          <a href="/instructor/students.html" class="link link-primary">Students &amp; Cohorts &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

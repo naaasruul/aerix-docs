@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration &amp; Sign In &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Getting Started</a></li><li>Registration &amp; Sign In</li></ul></div>
+        <span class="badge badge-outline mb-3">Getting Started</span>
+        <h1 class="text-3xl font-bold mb-2">Registration &amp; Sign In</h1>
+        <p class="opacity-70 mb-8">Every learner, instructor, and admin enters the platform through the same authentication screens. This page documents the account creation and sign-in flow shared across roles &mdash; role-specific dashboards are covered in each phase's Dashboard page.</p>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Account Registration</h2>
+            <p class="opacity-70 mb-3">The registration page allows new learners to establish an official account on the AERIX platform.</p>
+            <figure class="doc-shot mb-4">
+              <img src="/assets/img/getting-started/register.jpg" alt="AERIX account registration form" />
+              <figcaption>The Create Your Account page, reached at /register.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>First &amp; Last Name:</b> Text fields to input the learner's full legal name.</li>
+              <li><b>Email Address:</b> Input field requiring a valid, unique email for communication and login credentials.</li>
+              <li><b>Password Setup:</b> Secure field enforcing password policy (minimum 8 characters) with an eye icon to toggle password visibility.</li>
+              <li><b>Confirm Password:</b> Secondary password field that must match before the account can be created.</li>
+              <li><b>Terms &amp; Policies Agreement:</b> Mandatory checkbox confirming agreement to the Terms of Service and Privacy Policy.</li>
+              <li><b>Create Account Action:</b> Primary action button submitting the registration details.</li>
+              <li><b>Sign In Redirect:</b> Direct link for returning users who already possess active credentials.</li>
+              <li><b>Referral Link Support:</b> Registering via a referral link (e.g. <code>/register?ref=CODE</code>) automatically credits the referring student once the new account is created.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Sign In (Authentication)</h2>
+            <p class="opacity-70 mb-3">Provides secure access control for existing registered users of any role &mdash; student, instructor, or admin. After signing in, the platform automatically redirects to the correct role-specific dashboard.</p>
+            <figure class="doc-shot mb-4">
+              <img src="/assets/img/getting-started/login.jpg" alt="AERIX sign in form" />
+              <figcaption>The Welcome Back sign-in page, reached at /login.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Email &amp; Password Input:</b> Fields to enter registered login credentials.</li>
+              <li><b>Password Visibility Toggle:</b> Eye icon inside the password field to reveal or mask the typed password.</li>
+              <li><b>Remember Me:</b> Option to preserve active user sessions on trusted personal devices.</li>
+              <li><b>Forgot Password:</b> Self-service recovery flow directing users to reset lost passwords via an emailed link.</li>
+              <li><b>Sign In Action:</b> Primary authorization button that authenticates the user and redirects them to their role's dashboard (Student, Instructor, or Admin).</li>
+              <li><b>Create Account Redirect:</b> Link for new visitors to reach the registration page.</li>
+              <li><b>One-Time Password Step:</b> When the platform's login OTP security setting is enabled, a second verification step requests a one-time code sent to the user's email before granting access.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Password Recovery</h2>
+            <p class="opacity-70 mb-3">A self-service flow for users who cannot remember their password.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Forgot Password Form:</b> Collects the account's email address and sends a password reset link.</li>
+              <li><b>Reset Password Form:</b> Reached via the emailed link; lets the user set a new password after confirming it twice.</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/getting-started/roles-and-access.html" class="link link-hover opacity-70">&larr; Roles &amp; Access</a>
+          <a href="/student/dashboard.html" class="link link-primary">Student Phase &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

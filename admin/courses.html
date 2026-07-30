@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses &amp; Bundles &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Admin</a></li><li>Courses &amp; Bundles</li></ul></div>
+        <span class="badge badge-error badge-outline mb-3">Phase 3 &middot; Admin</span>
+        <h1 class="text-3xl font-bold mb-2">Courses &amp; Bundles</h1>
+        <p class="opacity-70 mb-8">This page group covers the full course catalog: reviewing and approving/rejecting instructor-submitted courses, managing the taxonomy (categories and languages) used to organize them, administering course bundles, and a read-only view into every instructor's access-control cohorts and rules.</p>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">All Courses</h2>
+            <p class="opacity-70 mb-3">A searchable, multi-filter table of every course on the platform.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/courses.jpg" alt="Admin All Courses table" />
+              <figcaption>All Courses: status/visibility/pricing filters and inline status dropdown.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Search Field:</b> Matches title, description, or category.</li>
+              <li><b>Status Filter:</b> All Status, Published, Pending, Draft, Archived (defaults to hiding archived courses when no filter is set).</li>
+              <li><b>Visibility Filter:</b> All Visibility, Public, Private, Draft.</li>
+              <li><b>Pricing Filter:</b> All Pricing, Free, Paid.</li>
+              <li><b>Total / Pending Badges:</b> Header badges, with a clickable "Pending: N" shortcut to the Pending Courses view.</li>
+              <li><b>Course Column:</b> Thumbnail, title, category.</li>
+              <li><b>Instructor Column:</b> Name and email, or "N/A" if the course has no owner.</li>
+              <li><b>Price Column:</b> "Free," or the sale price with the regular price struck through when discounted.</li>
+              <li><b>Enrollments Column:</b> Total enrollment count.</li>
+              <li><b>Status Column:</b> Inline dropdown (Draft/Pending/Published/Archived) that auto-submits and recolors itself on change &mdash; lets the admin change a course's status directly from the list.</li>
+              <li><b>Created Column:</b> Course creation date.</li>
+              <li><b>Approve / Reject Buttons:</b> Shown only for pending courses; each opens a confirmation dialog with an optional reason.</li>
+              <li><b>View Button:</b> Opens Course Details.</li>
+              <li><b>Archive Button:</b> Soft-deletes (archives) the course after a confirmation prompt; hidden once already archived.</li>
+              <li><b>Pagination:</b> 20 courses per page.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Pending Courses</h2>
+            <p class="opacity-70 mb-3">A focused review queue for courses awaiting approval, with a reminder that the admin should review the full curriculum &mdash; including quiz questions and lesson content &mdash; since approving a course also awards the instructor's course-approval points.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Course Column:</b> Thumbnail, title, category.</li>
+              <li><b>Instructor Column:</b> Name and email.</li>
+              <li><b>Submitted Column:</b> Submission date.</li>
+              <li><b>Approve / Reject Buttons / View Action.</b></li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Details</h2>
+            <p class="opacity-70 mb-3">The full review page for a single course, opened from any course list.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Header:</b> Featured image, title, inline status dropdown (auto-submitting), category badge, difficulty badge.</li>
+              <li><b>Summary Fields:</b> Instructor, pricing, language, enrollment count, lesson/quiz/assignment counts, total video duration in hours, average rating with review count.</li>
+              <li><b>Archived Notice, Approval Reason, Rejection Reason:</b> Contextual alerts shown when applicable.</li>
+              <li><b>Approve / Reject / Archive Buttons.</b></li>
+              <li><b>Description Tab:</b> Full rich-text description, learning objectives, requirements, tags, visibility, "Public Course" flag, max students, created/updated timestamps, and scheduled publish date if set.</li>
+              <li><b>Curriculum Tab:</b> Full accordion of every topic, with each lesson (embedded video preview, description), quiz (every question, every option, correct answer highlighted), and assignment (instructions, attached files) fully expandable for review &mdash; the admin can inspect the entire course content without leaving the page.</li>
+              <li><b>Instructor Tab:</b> Instructor photo, specialization, bio, email, phone, experience.</li>
+              <li><b>Reviews Tab:</b> Average rating summary and the full list of reviews with replies.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Categories</h2>
+            <p class="opacity-70 mb-3">CRUD management of the categories used to classify courses.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Total / Active / Inactive Stat Cards.</b></li>
+              <li><b>Search Field &amp; Status Filter:</b> Filter the table by name/slug or active state.</li>
+              <li><b>Name, Slug, Icon, Status, Order, Updated Columns.</b></li>
+              <li><b>New Category Button; Edit / Delete Row Actions</b> (deleting clears the category from any assigned courses rather than blocking).</li>
+              <li><b>Create/Edit Form Fields:</b> Name, Slug (auto-generated from name if left blank), Icon, Description, Active toggle, Display Order.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Languages</h2>
+            <p class="opacity-70 mb-3">CRUD management of the languages available for course selection, structurally identical to Course Categories.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Total / Active / Inactive Stat Cards.</b></li>
+              <li><b>Search Field &amp; Status Filter.</b></li>
+              <li><b>Name, Code, Native Name, Status, Order, Updated Columns.</b></li>
+              <li><b>New Language Button; Edit / Delete Row Actions.</b></li>
+              <li><b>Create/Edit Form Fields:</b> Name, Code (letters/hyphens only, unique), Native Name, Active toggle, Display Order.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Bundles</h2>
+            <p class="opacity-70 mb-3">Management of multi-course bundles, mirroring the instructor-side bundle builder but with admin approval authority. Reachable via the Courses sidebar dropdown.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Bundle Title Column:</b> Thumbnail and title.</li>
+              <li><b>Vendor Column:</b> The instructor who owns the bundle, or "N/A" for admin-created bundles.</li>
+              <li><b>Price, Courses Included Columns.</b></li>
+              <li><b>Status Column:</b> Active/Inactive badge.</li>
+              <li><b>Approval Column:</b> Approved/Rejected/Pending badge.</li>
+              <li><b>Approve / Reject Buttons:</b> Shown for pending bundles.</li>
+              <li><b>Edit / Delete Row Actions.</b></li>
+              <li><b>Create Bundle Button and Form:</b> Title, Description, Price, Status (Active/Inactive), Select Courses to Include (multi-select of published courses, minimum 2), Featured Image; bundles created by an admin are auto-approved.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Access Control (Oversight)</h2>
+            <p class="opacity-70 mb-3">A platform-wide, read-only view into every instructor's student cohorts and course access rules; admins manage these on an instructor's behalf via impersonation rather than editing them directly here.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Cohorts Table:</b> Name, Owner (the instructor who created it), Member count, Created date, paginated separately from the rules table.</li>
+              <li><b>Course Access Rules Table:</b> Course/Bundle the rule applies to, Audience (Cohort name / individual user / "All enrolled"), access Window (start &rarr; end date), Created By, and an Active/Inactive status badge.</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/admin/users.html" class="link link-hover opacity-70">&larr; Instructors, Students &amp; Users</a>
+          <a href="/admin/enrollments-payments.html" class="link link-primary">Enrollments &amp; Payments &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

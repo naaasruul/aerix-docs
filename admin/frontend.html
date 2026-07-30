@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Manager &amp; Blog &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Admin</a></li><li>Frontend Manager &amp; Blog</li></ul></div>
+        <span class="badge badge-error badge-outline mb-3">Phase 3 &middot; Admin</span>
+        <h1 class="text-3xl font-bold mb-2">Frontend Manager &amp; Blog</h1>
+        <p class="opacity-70 mb-8">This page group covers everything that shapes the public-facing marketing site's content and the platform's blog: banners, navigation menus, every editable marketing page (Homepage, About, Contact, FAQ, Marquee, SEO metadata, footer/contact details), legal/custom pages, the blog itself with categories and comment moderation, the newsletter tool, and the admin's own profile settings.</p>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">App Banners</h2>
+            <p class="opacity-70 mb-3">Manages promotional banner images (e.g. shown on the mobile app or homepage carousel).</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/banners.jpg" alt="Admin App Banners table" />
+              <figcaption>App Banners: promotional banner management.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Table Columns:</b> Image thumbnail, Title, Subtitle, Order, Active/Inactive Status.</li>
+              <li><b>Create/Edit Form Fields:</b> Banner Image (required on create), Title, Subtitle, Link (URL), Button Text (defaults to "Learn More"), Display Order, Active toggle.</li>
+              <li><b>Delete Row Action.</b></li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Menus</h2>
+            <p class="opacity-70 mb-3">Manages the platform's navigable menu structures (e.g. main navigation, mobile navigation, footer links, quick links).</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/menus-list.jpg" alt="Admin Menus list" />
+              <figcaption>All menus</figcaption>
+            </figure>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/menus-edit.jpg" alt="Admin Edit Menu items and structure" />
+              <figcaption>Editing a menu's items and structure</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Menus Table:</b> Name, item count, per-menu Edit link.</li>
+              <li><b>Create/Edit Menu Fields:</b> Name, Slug (auto-generated if blank), Location (a unique key such as "main-navigation," with suggested values offered), Description, Active toggle.</li>
+              <li><b>Add/Edit Menu Item Form (on the Edit Menu page):</b> Title, URL (or, alternatively, a Laravel Route Name plus optional Route Parameters as JSON &mdash; URL takes precedence if both are set), Target (Same tab/New tab/Parent frame/Top frame), Parent Item (for building submenus), Active toggle.</li>
+              <li><b>Menu Items Tree:</b> Displays existing items nested under their parents, drag-reorderable; dragging updates each item's Order value via an auto-saving reorder request.</li>
+              <li><b>Delete Menu Item Action.</b></li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Homepage</h2>
+            <p class="opacity-70 mb-3">A section-by-section editor for the public homepage's content blocks.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/frontend-homepage.jpg" alt="Admin Homepage content editor" />
+              <figcaption>Homepage section editor.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Hero Section:</b> Preheading, Heading, Description, CTA Button Label &amp; URL, Hero Image upload.</li>
+              <li><b>Testimonial Section:</b> Title, Subtitle, CTA Label &amp; URL.</li>
+              <li><b>Blog Preview Section:</b> Title, Subtitle, Description.</li>
+              <li><b>About Section:</b> Subheading, Heading, Description, CTA Label &amp; URL, Author Name &amp; Title, Image upload.</li>
+              <li><b>Discount/Promo Section:</b> Heading, Description, Primary and Secondary CTA Label &amp; URL pairs.</li>
+              <li><b>Features Section:</b> Title, Subtitle, Description, Highlight Count, Highlight Label, Image upload, and a repeatable list of Feature Items (Icon, Title, Description).</li>
+              <li><b>Newsletter CTA Section:</b> Heading, Description, input Placeholder text, Button Label.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">About Page</h2>
+            <p class="opacity-70 mb-3">A section editor for the public About page.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/frontend-about.jpg" alt="Admin About Page content editor" />
+              <figcaption>About Page section editor.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Hero Section:</b> Subheading, Heading, Description, CTA Label &amp; URL, Author Name &amp; Title.</li>
+              <li><b>Features Section:</b> Title, Subtitle, Description, and a repeatable list of Feature Items (Icon, Text).</li>
+              <li><b>Highlights Section:</b> Two independent repeatable lists (Left, Right), each item with an Icon, Count, and Label &mdash; typically used for stat counters.</li>
+              <li><b>CTA Section:</b> Heading, Description, Primary and Secondary CTA Label &amp; URL pairs.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Contact Page</h2>
+            <p class="opacity-70 mb-3">A section editor for the public Contact page.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/frontend-contact.jpg" alt="Admin Contact Page content editor" />
+              <figcaption>Contact Page section editor.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Hero Section:</b> Eyebrow text, Heading, Description.</li>
+              <li><b>Contact Methods:</b> A repeatable list (up to 8) of contact entries, each with an Icon, Label, Type, Value, and optional Link.</li>
+              <li><b>Form Section:</b> Heading, Description, Submit Button Label, Success Message, Subject Prefix (used when composing the notification email from a form submission).</li>
+              <li><b>Map Section:</b> Embed URL (for an embedded map iframe) and a Caption.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">FAQ Content</h2>
+            <p class="opacity-70 mb-3">Manages the question/answer pairs shown on the public FAQ page.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/frontend-faq.jpg" alt="Admin FAQ Content editor" />
+              <figcaption>FAQ Content editor.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>FAQ Items:</b> A repeatable list (up to 12) of Question and Answer text fields.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Marquee Items</h2>
+            <p class="opacity-70 mb-3">Manages the scrolling logo/text marquee strip shown on the public site.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/frontend-marquee.jpg" alt="Admin Marquee Items editor" />
+              <figcaption>Marquee Items editor.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Marquee Items:</b> A repeatable list (up to 20), each with a Text label and an optional Image upload.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">SEO Metadata</h2>
+            <p class="opacity-70 mb-3">Per-page meta title/description overrides for search engines.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/frontend-seo.jpg" alt="Admin SEO Metadata editor" />
+              <figcaption>SEO Metadata editor.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Core Pages:</b> Predefined list &mdash; Home, Courses Listing, FAQ, Events, Instructors, About, Blog Index, Contact, Testimonials.</li>
+              <li><b>Custom Pages:</b> Every page created under Custom Pages is also listed.</li>
+              <li><b>Meta Title / Meta Description Fields:</b> Per-page text inputs; only pages with at least one field filled in are saved.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Footer &amp; Contact</h2>
+            <p class="opacity-70 mb-3">The site-wide footer content editor.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/frontend-settings.jpg" alt="Admin Frontend Settings Footer and Contact editor" />
+              <figcaption>Frontend Settings: Footer &amp; Contact editor.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Branding:</b> About Text, Tagline, Copyright text.</li>
+              <li><b>Contact:</b> Email, Phone, Address, Hours.</li>
+              <li><b>Social Links:</b> A repeatable list (up to 8) of Label, URL, and Icon, used to render the footer's social icon row.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Custom Pages</h2>
+            <p class="opacity-70 mb-3">Manages static legal/informational pages such as Privacy Policy, Terms &amp; Conditions, or GDPR Compliance.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/custom-pages.jpg" alt="Admin Custom Pages list" />
+              <figcaption>Custom Pages: static legal/informational page management.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Table Columns:</b> Title, Description, Slug.</li>
+              <li><b>Edit Form Fields:</b> Title, Short Description, Content (rich-text editor). Custom pages cannot be created or deleted from this screen &mdash; only edited &mdash; since they are pre-seeded.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Blog Posts</h2>
+            <p class="opacity-70 mb-3">Full CRUD management of blog articles.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/blog-posts.jpg" alt="Admin Blog Posts list" />
+              <figcaption>Blog Posts: list with status indicators.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Total, Published, Scheduled, Drafts Stat Cards.</b></li>
+              <li><b>Search Field, Status Filter (Published/Scheduled/Draft), Category Filter.</b></li>
+              <li><b>Table:</b> Post list with status indicators (referenced from the index; full column set matches the stat categorization above).</li>
+              <li><b>Create/Edit Form Fields:</b> Title, Slug (auto-generated if blank), Blog Category (or a free-text Category Label if no category is selected), Author Name, Excerpt, Content (rich-text), Featured Image upload, Tags (comma-separated), Published toggle, Published At date/time (defaults to now if publishing without a date), Reading Time (minutes).</li>
+              <li><b>Blog Post Detail:</b> Shows approved/total comment counts and the 5 most recent comments alongside the post content.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Blog Categories</h2>
+            <p class="opacity-70 mb-3">CRUD management of blog post categories, structurally identical to Course Categories.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/blog-categories.jpg" alt="Admin Blog Categories table" />
+              <figcaption>Blog Categories management.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Total / Active / Inactive Stat Cards.</b></li>
+              <li><b>Search Field &amp; Status Filter.</b></li>
+              <li><b>Table Columns:</b> Name, Slug, Color, Status, Order.</li>
+              <li><b>Create/Edit Form Fields:</b> Name, Slug, Description, Color, Active toggle, Display Order.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Blog Comments</h2>
+            <p class="opacity-70 mb-3">Moderation queue for reader comments left on blog posts.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/blog-comments.jpg" alt="Admin Blog Comments moderation queue" />
+              <figcaption>Blog Comments moderation queue.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Total, Approved, Pending Stat Cards.</b></li>
+              <li><b>Search Field:</b> Matches author name, author email, or comment body.</li>
+              <li><b>Status Filter, Post Filter</b> (narrow to comments on one specific post).</li>
+              <li><b>Toggle Approve/Pending Button:</b> Flips a comment's approval state.</li>
+              <li><b>Delete Button.</b></li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Newsletter</h2>
+            <p class="opacity-70 mb-3">Subscriber list and a simple email-blast composer.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/newsletter.jpg" alt="Admin Newsletter subscribers and composer" />
+              <figcaption>Newsletter: subscriber list and composer.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Send Newsletter Form:</b> Subject and Message fields; a "Select recipients" checkbox list lets the admin target specific subscribers, defaulting to every subscriber if none are individually selected.</li>
+              <li><b>Subscribers Table:</b> Per-row selection checkbox, Email, Subscribed date, Source (how the address was collected).</li>
+              <li><b>Select All / Toggle All Controls.</b></li>
+              <li><b>Send Newsletter Button.</b></li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Admin Profile</h2>
+            <p class="opacity-70 mb-3">The admin's own account settings, reached via the sidebar profile card.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Profile Photo:</b> Upload with live preview.</li>
+              <li><b>Full Name, Email Address:</b> Required identity fields (email must be unique).</li>
+              <li><b>Phone Number:</b> Optional.</li>
+              <li><b>New Password / Confirm Password:</b> Optional password change (minimum 8 characters).</li>
+              <li><b>Save Changes Button.</b></li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/admin/gamification.html" class="link link-hover opacity-70">&larr; Gamification</a>
+          <a href="/admin/settings.html" class="link link-primary">Platform Settings &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

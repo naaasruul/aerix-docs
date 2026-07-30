@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Builder &amp; Bookings &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Instructor</a></li><li>Event Builder &amp; Bookings</li></ul></div>
+        <span class="badge badge-secondary badge-outline mb-3">Phase 2 &middot; Instructor</span>
+        <h1 class="text-3xl font-bold mb-2">Event Builder &amp; Bookings</h1>
+        <p class="opacity-70 mb-8">This is the instructor's in-person/live event tooling: a five-step event builder (Basics, Schedule, Highlights, Speakers, Review) plus a booking manager with CSV export and bulk attendee email.</p>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Events List</h2>
+            <p class="opacity-70 mb-3">Every event the instructor hosts or co-hosts, one card per event.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/events-list.jpg" alt="Instructor events list with booking chips" />
+              <figcaption>Events List with booking chips and status badges.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Create Event Button:</b> Starts the event builder.</li>
+              <li><b>Event Card Image:</b> Featured thumbnail, with a start-date badge and a Published/Draft status badge overlaid.</li>
+              <li><b>Event Title:</b> Links to the event's public page.</li>
+              <li><b>Summary:</b> Short description excerpt.</li>
+              <li><b>Start Time:</b> Formatted start time, or "Start TBD."</li>
+              <li><b>Seats:</b> Total seat capacity, or "Unlimited."</li>
+              <li><b>Booking Chips:</b> Total bookings, Confirmed bookings, Remaining seats, and current publish Status.</li>
+              <li><b>Builder Button:</b> Opens the event builder at the Basics step.</li>
+              <li><b>Bookings Button:</b> Opens the event's booking list.</li>
+              <li><b>Empty State:</b> Message shown when the instructor has no events yet.</li>
+              <li><b>Pagination:</b> Page controls for the events list.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Event Builder &mdash; Step Indicator</h2>
+            <p class="opacity-70 mb-3">A five-step progress bar shown at the top of every builder screen.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Step Chips:</b> Basics, Schedule, Highlights, Speakers, and Review, each numbered and clickable once unlocked.</li>
+              <li><b>Completed Indicator:</b> Checkmark shown on steps that have all required fields filled in.</li>
+              <li><b>Locked State:</b> Later steps are unclickable until all of their prerequisite steps are complete.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Event Builder &mdash; Basics</h2>
+            <p class="opacity-70 mb-3">The first step, capturing the event's identity and hosting details.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/event-builder.jpg" alt="Event Builder Basics step form" />
+              <figcaption>Event Builder &mdash; Basics step.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Event Title:</b> Required text field.</li>
+              <li><b>Short Summary:</b> Optional one-line summary, limited to 255 characters with a live counter.</li>
+              <li><b>Detailed Description:</b> Textarea for the full event description.</li>
+              <li><b>Event Thumbnail:</b> Required image upload (JPEG/PNG/WebP, up to 5MB) with a live preview.</li>
+              <li><b>Event Location (description):</b> Textarea describing what attendees should expect at the venue.</li>
+              <li><b>Venue / Location:</b> Short text field for the venue name or address.</li>
+              <li><b>Contact Phone / Contact Email:</b> Attendee-facing contact details, pre-filled from the instructor's profile.</li>
+              <li><b>Co-instructors:</b> Multi-select of other approved instructors to add as co-hosts; the current instructor is always included automatically.</li>
+              <li><b>Save &amp; Continue Button:</b> Saves the step and advances to Schedule.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Event Builder &mdash; Schedule &amp; Pricing</h2>
+            <p class="opacity-70 mb-3">The second step, setting when the event happens and what it costs.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Start Date:</b> Required date field.</li>
+              <li><b>End Date:</b> Optional date field for multi-day events.</li>
+              <li><b>Start Time / End Time:</b> Optional time fields.</li>
+              <li><b>Total Seats:</b> Optional capacity limit; unlimited if left blank.</li>
+              <li><b>Ticket Price:</b> Numeric price in the site's configured currency; 0 for a free event.</li>
+              <li><b>Contact Phone / Contact Email:</b> Editable again at this step.</li>
+              <li><b>Back / Save &amp; Continue Buttons:</b> Navigate to the previous step or advance to Highlights.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Event Builder &mdash; Highlights</h2>
+            <p class="opacity-70 mb-3">The third step, listing the event's key selling points; at least one highlight is required to continue.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Highlight Cards:</b> A dynamic list (three shown by default) each with a Title and Description field.</li>
+              <li><b>Add Highlight Button:</b> Appends another highlight card.</li>
+              <li><b>Remove Button:</b> Deletes a highlight card (hidden when only one remains).</li>
+              <li><b>Back / Save &amp; Continue Buttons:</b> Navigate to the previous step or advance to Speakers.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Event Builder &mdash; Speakers</h2>
+            <p class="opacity-70 mb-3">The fourth step, introducing the event's speakers or hosts; at least one fully completed speaker (with a photo) is required to continue.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Speaker Cards:</b> A dynamic list (three shown by default) each with Name, Role/Title, Email, Phone, a required Speaker Photo upload (JPEG/PNG/WebP up to 5MB), and a Short Bio textarea.</li>
+              <li><b>Back / Save &amp; Continue Buttons:</b> Navigate to the previous step or advance to Review.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Event Builder &mdash; Review &amp; Publish</h2>
+            <p class="opacity-70 mb-3">The final step, summarizing the event before it goes live.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Event Overview:</b> Read-only summary of the title, summary, and full description.</li>
+              <li><b>Schedule Summary:</b> Read-only dates, time, location, seat count, and price.</li>
+              <li><b>Highlights Summary:</b> Read-only list of the saved highlights.</li>
+              <li><b>Speakers Summary:</b> Read-only cards for each saved speaker.</li>
+              <li><b>Instructors List:</b> All assigned instructors, with a "You" badge on the current user.</li>
+              <li><b>Publish Status:</b> Radio choice &mdash; "Save as draft" or "Publish event."</li>
+              <li><b>Publish / Update Status Button:</b> Saves the publish state and returns to the Events list.</li>
+              <li><b>Back Link:</b> Returns to the Speakers step.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Event Bookings</h2>
+            <p class="opacity-70 mb-3">The attendee list and management tools for a single event.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/event-bookings.jpg" alt="Instructor event bookings table" />
+              <figcaption>Event Bookings: attendee list and management tools.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Export CSV Button:</b> Downloads the current filtered booking list as a CSV file (Attendee, Email, Phone, Seats, Status, Booked At, Reference).</li>
+              <li><b>Send Email Button:</b> Opens the Message Attendees modal (shown only when the event has at least one booking).</li>
+              <li><b>Status Filter:</b> Dropdown &mdash; All statuses, Pending, Confirmed, or Cancelled.</li>
+              <li><b>Search Field:</b> Filters bookings by attendee name, email, phone, or reference code.</li>
+              <li><b>Bookings Table:</b> Lists each booking's Attendee name/email, Contact (email/phone), Seats reserved, an inline Change Status dropdown (auto-submits on change), Booked At timestamp, and Reference code.</li>
+              <li><b>Empty State:</b> Message shown when the event has no bookings yet.</li>
+              <li><b>Pagination:</b> Page controls (20 per page).</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Message Attendees (Email Modal)</h2>
+            <p class="opacity-70 mb-3">A bulk-email tool for reaching event attendees by booking status.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Audience:</b> Dropdown choosing recipients &mdash; All Attendees, or a specific booking status &mdash; each labeled with a live recipient count.</li>
+              <li><b>Recipient Totals:</b> Panel breaking down attendee counts by All, Confirmed, Pending, and Cancelled.</li>
+              <li><b>Email Subject:</b> Required text field, pre-filled with a default subject.</li>
+              <li><b>Message Body:</b> Required textarea, pre-filled with a default message.</li>
+              <li><b>Live Preview:</b> Card that mirrors the Subject and Body as they're typed.</li>
+              <li><b>Send Email Button:</b> Sends the email to every matching attendee; shows a sending-progress indicator.</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/instructor/assignments-quizzes.html" class="link link-hover opacity-70">&larr; Assignments &amp; Quizzes</a>
+          <a href="/instructor/analytics-reviews.html" class="link link-primary">Analytics &amp; Reviews &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

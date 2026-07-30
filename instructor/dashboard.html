@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard &amp; Onboarding &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Instructor</a></li><li>Dashboard &amp; Onboarding</li></ul></div>
+        <span class="badge badge-secondary badge-outline mb-3">Phase 2 &middot; Instructor</span>
+        <h1 class="text-3xl font-bold mb-2">Dashboard &amp; Onboarding</h1>
+        <p class="opacity-70 mb-8">This page group covers how someone becomes an AERIX instructor and the two screens that bracket the rest of the instructor portal: the public application form and the approval-waiting screen, followed by the dashboard that greets every approved instructor after login.</p>
+
+        <div class="grid sm:grid-cols-2 gap-4 mb-10">
+          <figure class="doc-shot">
+            <img src="/assets/img/instructor/dashboard-1.jpg" alt="Instructor dashboard stat cards and recent activity feed" />
+            <figcaption>Instructor Dashboard: stat cards and Recent Activity feed.</figcaption>
+          </figure>
+          <figure class="doc-shot">
+            <img src="/assets/img/instructor/dashboard-2.jpg" alt="Instructor dashboard popular courses and quick create panel" />
+            <figcaption>My Popular Courses and Quick Create panel.</figcaption>
+          </figure>
+        </div>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Become an Instructor (Public Application Form)</h2>
+            <p class="opacity-70 mb-3">A public, no-login-required form that visitors fill out to apply for an instructor account; submitting it creates an unapproved instructor account pending admin review.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>First Name / Last Name:</b> Required text fields for the applicant's legal name.</li>
+              <li><b>Email Address:</b> Required, unique email used for login and communication.</li>
+              <li><b>Phone Number:</b> Required contact phone field.</li>
+              <li><b>Password / Confirm Password:</b> Required password fields (minimum 8 characters) with show/hide toggle icons.</li>
+              <li><b>Bio:</b> Required textarea describing the applicant, limited to 500 characters with a live "0 / 500" counter.</li>
+              <li><b>Years of Experience:</b> Required dropdown (0-1, 2-5, 6-10, 10+ years).</li>
+              <li><b>Specialization:</b> Required text field for the applicant's subject-matter focus.</li>
+              <li><b>Previous Experience:</b> Required textarea describing prior teaching or professional experience.</li>
+              <li><b>Highest Degree:</b> Required dropdown (High School, Bachelor's, Master's, PhD, Other).</li>
+              <li><b>Field of Study:</b> Required text field.</li>
+              <li><b>Certifications:</b> Optional textarea for listing relevant certifications.</li>
+              <li><b>Profile Photo:</b> Required image upload (JPEG/PNG/JPG, max 5MB).</li>
+              <li><b>Resume / CV:</b> Required document upload (PDF, DOC, or DOCX, max 10MB).</li>
+              <li><b>reCAPTCHA Widget:</b> Bot-verification challenge shown before submission when reCAPTCHA is enabled site-wide.</li>
+              <li><b>Terms Checkbox:</b> Required agreement to the Terms of Service and Privacy Policy.</li>
+              <li><b>Submit Application Button:</b> Submits the form; disables itself and shows a spinner while processing.</li>
+              <li><b>Why Become an Instructor Box:</b> Informational panel listing benefits (reach students, set your own schedule, earn money, build your brand).</li>
+              <li><b>Already Have an Account Link:</b> Points existing users to the login page instead.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Application Under Review (Pending Approval)</h2>
+            <p class="opacity-70 mb-3">Shown in place of the dashboard to any instructor whose account has not yet been approved, or whose application was rejected.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Status Heading:</b> Reads "Application Rejected" or "Application Under Review" depending on the account's current state.</li>
+              <li><b>Status Message:</b> A success-styled box showing the admin's approval note when approved-but-pending activation, or a warning-styled box showing the admin's rejection reason when rejected.</li>
+              <li><b>Logout Button:</b> Signs the instructor out of the account.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Instructor Dashboard</h2>
+            <p class="opacity-70 mb-3">The landing page after login for approved instructors, summarizing performance and surfacing quick actions.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Welcome Heading:</b> Personalized greeting using the instructor's first name.</li>
+              <li><b>Total Courses:</b> Stat card showing the count of courses the instructor owns.</li>
+              <li><b>Unique Students:</b> Stat card showing the distinct count of students across all approved/completed enrollments.</li>
+              <li><b>Average Rating:</b> Stat card showing the average review rating across the instructor's courses, or a dash if none.</li>
+              <li><b>Total Earnings:</b> Stat card showing lifetime completed-payment earnings in the site's configured currency.</li>
+              <li><b>Recent Activity Feed:</b> Combined, most-recent-first list of new enrollments and new reviews, each with an icon, title, description, and relative timestamp; shows an empty state when there is no activity yet.</li>
+              <li><b>My Popular Courses:</b> Up to three of the instructor's most recently updated courses, each showing star rating, title (links to the course builder), lesson count, student count, price or "Free", and a "Manage Course" button; shows an empty state when no courses exist.</li>
+              <li><b>Quick Create Panel:</b> Shortcut buttons for "Create New Course," "Create New Event," and "Manage Events."</li>
+              <li><b>Announcements Panel:</b> Static informational cards &mdash; a "Need Help?" support message and a "Promote Your Events" tip.</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/student/settings.html" class="link link-hover opacity-70">&larr; Student Phase</a>
+          <a href="/instructor/courses.html" class="link link-primary">Course Builder &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

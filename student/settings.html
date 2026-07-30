@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Settings &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Student</a></li><li>Account Settings</li></ul></div>
+        <span class="badge badge-info badge-outline mb-3">Phase 1 &middot; Student</span>
+        <h1 class="text-3xl font-bold mb-2">Account Settings</h1>
+        <p class="opacity-70 mb-8">This page centralizes personal information, password, notification, and account-deletion controls, alongside a mobile-only hub screen that surfaces the rest of the app's sections.</p>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Profile Information</h2>
+            <p class="opacity-70 mb-3">Lets the student update their public profile details and photo.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/settings-1.jpg" alt="Account Settings Profile Information form" />
+              <figcaption>Profile Information &mdash; photo, name, email, and phone.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Profile Picture:</b> Avatar upload control with a live preview; clicking the image (or its camera overlay) opens a file picker for a new photo.</li>
+              <li><b>Full Name:</b> Required text field for the student's display name.</li>
+              <li><b>Email Address:</b> Required email field used for login and communication; must be unique across accounts.</li>
+              <li><b>Phone Number:</b> Optional text field for a contact phone number.</li>
+              <li><b>Cancel:</b> Button that resets the form to its last saved values.</li>
+              <li><b>Save Changes:</b> Primary button submitting the updated profile information.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Change Password</h2>
+            <p class="opacity-70 mb-3">Lets the student update their account password, verified against their current one.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/settings-2.jpg" alt="Account Settings Change Password and Notification Preferences forms" />
+              <figcaption>Change Password &amp; Notification Preferences.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Current Password:</b> Field for the existing password, required only when setting a new one; includes an eye icon to toggle visibility.</li>
+              <li><b>New Password:</b> Field for the replacement password (minimum 8 characters); includes an eye icon to toggle visibility.</li>
+              <li><b>Confirm New Password:</b> Field that must match the new password before it is accepted; includes an eye icon to toggle visibility.</li>
+              <li><b>Cancel:</b> Button that clears the password fields without submitting.</li>
+              <li><b>Update Password:</b> Button submitting the password change.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Notification Preferences</h2>
+            <p class="opacity-70 mb-3">Controls which categories of notifications the student receives, saved automatically as each toggle is switched.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Email Notifications:</b> Toggle controlling whether the student receives general email notifications.</li>
+              <li><b>Course Reminders:</b> Toggle controlling reminder emails about course activity and deadlines.</li>
+              <li><b>Progress Reports:</b> Toggle controlling periodic emails summarizing the student's learning progress.</li>
+              <li><b>Marketing Emails:</b> Toggle controlling promotional and marketing email communications.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Danger Zone</h2>
+            <p class="opacity-70 mb-3">Contains the irreversible account-deletion request, gated behind admin approval.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/settings-3.jpg" alt="Account Settings Danger Zone with account deletion request" />
+              <figcaption>Danger Zone &mdash; account deletion request.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Deletion Status Banner:</b> Alert shown when a deletion request exists, indicating whether it is awaiting approval, was rejected (with the admin's note), or has already been approved.</li>
+              <li><b>Delete Account:</b> Button that opens a confirmation dialog and, once confirmed, submits an account deletion request for admin review; it becomes disabled and reads "Awaiting Approval" while a request is pending.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Profile Hub (Mobile)</h2>
+            <p class="opacity-70 mb-3">A mobile-app-only screen that consolidates account identity and links to every other section, since the mobile shell's bottom navigation has limited slots.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Profile Header:</b> Displays the student's avatar, name, and email, with a gear icon shortcut to Settings.</li>
+              <li><b>Points Balance:</b> Card showing the current point total with a Wallet button linking to the Points Wallet page.</li>
+              <li><b>My Learning:</b> Shortcut list linking to My Courses, Assignments, Quiz Attempts, Certificates, and Event Bookings.</li>
+              <li><b>Rewards:</b> Shortcut list linking to My Points, Point Catalog, Buy Points, and Referrals.</li>
+              <li><b>Account:</b> Shortcut list linking to Payment History, Messages, Community, Notifications, and Settings.</li>
+              <li><b>Logout:</b> Button that signs the student out of the application.</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/student/referral-wishlist.html" class="link link-hover opacity-70">&larr; Referrals &amp; Wishlist</a>
+          <a href="/instructor/dashboard.html" class="link link-primary">Instructor Phase &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

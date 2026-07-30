@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Courses &amp; Course Player &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Student</a></li><li>My Courses &amp; Course Player</li></ul></div>
+        <span class="badge badge-info badge-outline mb-3">Phase 1 &middot; Student</span>
+        <h1 class="text-3xl font-bold mb-2">My Courses &amp; Course Player</h1>
+        <p class="opacity-70 mb-8">This is the core learning experience of the platform: discovering and enrolling in courses, then working through lessons, quizzes, and assignments inside the Course Player, culminating in a completion certificate.</p>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">My Courses List</h2>
+            <p class="opacity-70 mb-3">Displays every course the student has an approved or completed enrollment in, one card per course.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/my-courses.jpg" alt="My Courses list showing enrolled course cards" />
+              <figcaption>My Courses List &mdash; enrolled course cards with status badges.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Course Card Image:</b> Featured image of the course, or a default placeholder.</li>
+              <li><b>Category Badge:</b> Overlay tag showing the course's category, when set.</li>
+              <li><b>Enrollment Status Badge:</b> Overlay tag reading "Pending Approval," "Enrolled," or "Completed" depending on enrollment state.</li>
+              <li><b>Locked Badge &amp; Access Message:</b> Overlay "Locked" tag with an explanatory note shown when the student's access to course content is currently restricted (e.g. payment or approval pending).</li>
+              <li><b>Star Rating:</b> Decorative five-star display on each card.</li>
+              <li><b>Course Title:</b> Clickable link into the Course Player.</li>
+              <li><b>Intro Video Play Icon:</b> Opens the course's intro video in a popup, when one is set.</li>
+              <li><b>Lesson Count:</b> Number of lessons in the course, shown as "N+ Lessons."</li>
+              <li><b>Capacity:</b> Maximum enrolled students for the course, or "Unlimited" when no cap is set.</li>
+              <li><b>Instructor:</b> Instructor's avatar and name.</li>
+              <li><b>Price Label:</b> Course price, or "Free."</li>
+              <li><b>Access Course Button:</b> Primary action opening the Course Player, shown for approved/completed enrollments.</li>
+              <li><b>Pending Approval Button:</b> Disabled-style action shown instead of Access Course while enrollment approval is outstanding; links to the course's public detail page.</li>
+              <li><b>Enrolled Date:</b> "Enrolled on [date]" caption.</li>
+              <li><b>Empty State:</b> "No Courses Enrolled Yet" message with a "Browse Courses" call-to-action button.</li>
+              <li><b>Pagination:</b> Page controls when enrollments span multiple pages (12 per page).</li>
+              <li><b>Mobile List View:</b> Compact row layout (image, title, instructor + lesson count, "Locked" tag) with a "Pending"/"Done" badge or chevron arrow, plus a header "+" button linking to Browse Courses.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Browse Courses</h2>
+            <p class="opacity-70 mb-3">Lets students discover and filter the public course catalog.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Browse All Courses Button (Desktop):</b> Links out to the platform's main public Courses catalog page.</li>
+              <li><b>Header Title (Mobile):</b> Dynamically reads "Free Courses," the active category name, or "All Courses" depending on the current filter.</li>
+              <li><b>Search Bar:</b> Text field filtering courses by title or tags, with a submit/filter button.</li>
+              <li><b>Category Tabs:</b> Horizontally scrollable pill list of active course categories (plus an "All" tab) for one-tap filtering.</li>
+              <li><b>Course Card:</b> Image, title, and price ("Free" or formatted price), linking to the course detail page.</li>
+              <li><b>Wishlist Toggle:</b> Heart-icon button on each card that adds or removes the course from the student's favorites without leaving the page.</li>
+              <li><b>Pagination:</b> Page controls for catalog results (12 per page).</li>
+              <li><b>Empty State:</b> "No courses found" message when no courses match the filters.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Browse Mentors</h2>
+            <p class="opacity-70 mb-3">Lets students discover course instructors ("mentors").</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/browse-mentors.jpg" alt="Browse Mentors page showing instructor cards with ratings" />
+              <figcaption>Browse Mentors &mdash; top mentors and full instructor grid.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Browse All Instructors Button (Desktop):</b> Links out to the platform's public Instructors directory.</li>
+              <li><b>Search Bar (Mobile):</b> Text field filtering mentors by name or specialization.</li>
+              <li><b>Top Mentor Section:</b> Grid of the six highest-rated instructors.</li>
+              <li><b>Mentor Section:</b> Grid of all remaining approved instructors.</li>
+              <li><b>Mentor Card:</b> Avatar, name, specialization (or generic "Instructor" label), and a five-star rating computed from approved course reviews; links to the instructor's public profile.</li>
+              <li><b>Empty State:</b> "No mentors found" message when no instructors match.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Player &mdash; Header &amp; Layout</h2>
+            <p class="opacity-70 mb-3">The persistent chrome around the Course Player, present regardless of which lesson, quiz, or assignment is open.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Sidebar Toggle Button:</b> Shows or hides the course outline sidebar.</li>
+              <li><b>Current Item Icon:</b> Play, question-mark, or document icon indicating whether the open item is a lesson, quiz, or assignment.</li>
+              <li><b>Current Item Title:</b> Name of the lesson/quiz/assignment currently being viewed.</li>
+              <li><b>Go to Course Home Link:</b> Returns to the My Courses list.</li>
+              <li><b>Previous / Next Floating Buttons:</b> Fixed navigation controls for moving to the prior or next item in the course curriculum.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Player &mdash; Sidebar/Outline</h2>
+            <p class="opacity-70 mb-3">The collapsible course curriculum navigator docked beside the main content area.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Search Course Content:</b> Text field for searching within the current course's lessons, quizzes, and assignments.</li>
+              <li><b>Topic/Chapter Header:</b> Collapsible section per course topic, showing the topic number, topic title, and a completed/total item progress count (e.g. "2/5").</li>
+              <li><b>Curriculum Item Row:</b> One row per lesson, quiz, or assignment, showing a type icon (play for lessons, comment for quizzes, document for assignments, or a lock icon if inaccessible), the item title, and its duration when applicable.</li>
+              <li><b>Item Status Indicator:</b> Check-circle icon when complete, lock icon when inaccessible, or an empty circle when available but not yet completed.</li>
+              <li><b>Locked State:</b> Items the student cannot yet access (e.g. due to sequential unlock rules) are visually dimmed and non-clickable.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Player &mdash; Lesson View</h2>
+            <p class="opacity-70 mb-3">The content pane shown when a lesson is the active curriculum item.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/course-player-lesson.jpg" alt="Course Player lesson view with video and mark as complete button" />
+              <figcaption>Course Player &mdash; Lesson View.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Lesson Title:</b> Name of the current lesson.</li>
+              <li><b>Video Player:</b> Embedded YouTube or Vimeo iframe, or a native Video.js player for uploaded video files, depending on how the lesson video is sourced.</li>
+              <li><b>Description:</b> Rich-text lesson description/body content.</li>
+              <li><b>Video Completion Notice:</b> Info alert warning that the lesson can only be marked complete once the video has finished playing.</li>
+              <li><b>Mark as Complete Button:</b> Marks the lesson done; disabled (with a tooltip explanation) until video watch progress reaches 95%, and relabels to "Completed" with a check icon once finished.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Player &mdash; Quiz Interface</h2>
+            <p class="opacity-70 mb-3">The content pane shown when a quiz is the active, not-yet-passed curriculum item.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/course-player-quiz.jpg" alt="Course Player quiz interface with question cards" />
+              <figcaption>Course Player &mdash; Quiz Interface.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Quiz Title &amp; Description:</b> Name and description of the quiz.</li>
+              <li><b>Passing Score Card:</b> Displays the minimum percentage required to pass.</li>
+              <li><b>Time Limit Card:</b> Displays the allotted time (minutes), shown only if the quiz is timed.</li>
+              <li><b>Total Questions Card:</b> Displays the number of questions in the quiz.</li>
+              <li><b>Previous Attempt Alert:</b> Shown if the student has attempted the quiz before; displays the prior score, a Passed/Failed badge, and a "View Results" button to review that attempt.</li>
+              <li><b>Question Card:</b> One per question, showing a question number badge, the question text, and a type badge ("True/False Question" or "Multiple Choice").</li>
+              <li><b>Answer Options:</b> Radio-button choices per question for the student to select an answer.</li>
+              <li><b>Submit Quiz Button:</b> Submits all answers for grading, accompanied by a reminder to review answers before submitting.</li>
+              <li><b>Floating Countdown Timer:</b> Fixed on-screen timer counting down the quiz's time limit, shown only for timed quizzes.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Player &mdash; Quiz Results</h2>
+            <p class="opacity-70 mb-3">The content pane shown after a quiz has been passed, or when reviewing a previous attempt.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/quiz-results-passed.jpg" alt="Quiz results showing a 100% passed score" />
+              <figcaption>A 100% passed result.</figcaption>
+            </figure>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/quiz-results-score.jpg" alt="Quiz results showing a 50% failed score with question review" />
+              <figcaption>A 50% failed result with question review.</figcaption>
+            </figure>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/quiz-results-review.jpg" alt="Quiz results per-question review showing correct and incorrect answers" />
+              <figcaption>Per-question correct/incorrect review.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Score Summary Card:</b> Large percentage score with a Passed/Failed badge and the quiz's passing-score threshold.</li>
+              <li><b>Correct Answers Card:</b> Count of correct answers out of total questions.</li>
+              <li><b>Retake Quiz Button:</b> Restarts the quiz for a new attempt.</li>
+              <li><b>Question Review List:</b> Per-question breakdown marked Correct or Incorrect, showing every answer option with the correct answer highlighted and the student's selected (wrong) answer flagged separately when applicable.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Player &mdash; Assignment Interface</h2>
+            <p class="opacity-70 mb-3">The content pane shown when an assignment is the active curriculum item.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Assignment Title, Description &amp; Instructions:</b> Rich-text fields describing what the student must complete.</li>
+              <li><b>Attachments List:</b> Instructor-provided reference files, each showing the file name, file size, a download icon, and an inline preview (see File Viewer below).</li>
+              <li><b>Submission Status Box:</b> Shown once a submission exists; displays the status label, grade percentage (if graded), instructor notes (if provided), and the submitted timestamp.</li>
+              <li><b>Your Submission:</b> Rich-text display of the student's previously submitted response text.</li>
+              <li><b>Submitted Files List:</b> Files the student previously uploaded, each with a download link.</li>
+              <li><b>Resubmission Form:</b> Shown when the instructor has returned the submission for changes; includes a "Ready to try again?" prompt, a Submission Text textarea, a file upload field (up to 10 files, 10MB each), and a Resubmit Assignment button.</li>
+              <li><b>Initial Submission Form:</b> Shown before any submission exists; a Submission Text textarea, a file upload field (same limits), and a Submit Assignment button.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Player &mdash; Assignment Submission Confirmation</h2>
+            <p class="opacity-70 mb-3">The confirmation pane shown immediately after successfully submitting an assignment.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Success Banner:</b> Check-circle icon with "Assignment Submitted Successfully!" heading and a note that the submission is pending instructor review.</li>
+              <li><b>Submission Details Box:</b> Submitted date/time and a status badge.</li>
+              <li><b>Your Submission:</b> The submitted response text, if any.</li>
+              <li><b>Submitted Files List:</b> Uploaded files with download links and file sizes.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Player &mdash; File Viewer</h2>
+            <p class="opacity-70 mb-3">A reusable inline preview component used wherever assignment attachments or submitted files appear.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>PDF Preview:</b> Embedded iframe rendering PDF files directly.</li>
+              <li><b>Image Preview:</b> Inline &lt;img&gt; rendering for image attachments.</li>
+              <li><b>Office Document Preview:</b> Word/Excel/PowerPoint files rendered via an embedded Google Docs viewer.</li>
+              <li><b>Unsupported File Notice:</b> Fallback message directing the student to use the download icon when a file type cannot be previewed inline.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Player &mdash; Completion Notice</h2>
+            <p class="opacity-70 mb-3">A banner injected above the active lesson/quiz/assignment content once the entire course has been completed.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Completion Icon &amp; Heading:</b> Check-circle icon with a "Congratulations! Course Completed" message.</li>
+              <li><b>Description:</b> Encouragement text noting the certificate is ready to download.</li>
+              <li><b>View Certificate Button:</b> Links to the Course Completion page for that course.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Course Completion Page</h2>
+            <p class="opacity-70 mb-3">The dedicated certificate and course-summary page reached after finishing a course.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/course-completion-1.jpg" alt="Course completion page showing certificate preview and download button" />
+              <figcaption>Course Completion Page &mdash; certificate preview and actions.</figcaption>
+            </figure>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/student/course-completion-2.jpg" alt="Course completion page showing course summary card" />
+              <figcaption>Course Completion Page &mdash; course summary details.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Certificate Preview:</b> Styled certificate card showing "Certificate of Completion," the student's full name, the course title, and the completion date.</li>
+              <li><b>Download Certificate Button:</b> Downloads/opens the certificate file in a new tab.</li>
+              <li><b>Back to My Courses Button:</b> Returns to the My Courses list.</li>
+              <li><b>View Course Details Button:</b> Opens the course's public detail page.</li>
+              <li><b>Course Summary Card:</b> Lists the Instructor name, Completion Date, Category (if set), and Difficulty (if set) for the completed course.</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/student/dashboard.html" class="link link-hover opacity-70">&larr; Dashboard &amp; Navigation</a>
+          <a href="/student/assignments.html" class="link link-primary">Assignments &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

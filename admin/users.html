@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instructors, Students &amp; Users &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Admin</a></li><li>Instructors, Students &amp; Users</li></ul></div>
+        <span class="badge badge-error badge-outline mb-3">Phase 3 &middot; Admin</span>
+        <h1 class="text-3xl font-bold mb-2">Instructors, Students &amp; Users</h1>
+        <p class="opacity-70 mb-8">This page group covers everyone who holds an account on the platform: managing the instructor approval pipeline, browsing and editing students, a generic (currently orphaned) user index, "login as" impersonation, and the account-deletion approval queue.</p>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">All Instructors</h2>
+            <p class="opacity-70 mb-3">A searchable, filterable table of every instructor account.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/instructors.jpg" alt="Admin All Instructors table" />
+              <figcaption>All Instructors: search, status filter, and approval actions.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Search Field:</b> Text input matching against instructor name, email, or specialization.</li>
+              <li><b>Status Filter:</b> Dropdown &mdash; All Status, Approved, Pending, Rejected.</li>
+              <li><b>Total / Pending Badges:</b> Header badges showing the total instructor count and, if any exist, a clickable "Pending: N" badge that jumps to the filtered pending view.</li>
+              <li><b>Instructor Column:</b> Avatar, name, and email.</li>
+              <li><b>Specialization Column:</b> The instructor's subject-matter focus, or "N/A."</li>
+              <li><b>Status Column:</b> Badge reading Approved, Rejected, or Pending.</li>
+              <li><b>Courses Column:</b> Count of courses owned by the instructor.</li>
+              <li><b>Enrollments Column:</b> Combined enrollment count across all of the instructor's courses.</li>
+              <li><b>Created Column:</b> Account creation date.</li>
+              <li><b>Approve / Reject Buttons:</b> Shown only for undecided applications; each opens a confirmation dialog with an optional free-text reason before submitting.</li>
+              <li><b>Login as Instructor Button:</b> Shown only for approved instructors; impersonates the instructor immediately (see Impersonation below).</li>
+              <li><b>Edit / View Buttons:</b> Open the Edit Instructor form or the Instructor Details page.</li>
+              <li><b>Pagination:</b> 20 instructors per page.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Pending Instructors</h2>
+            <p class="opacity-70 mb-3">The same table layout as All Instructors, pre-filtered to applications awaiting a decision (not yet approved, no rejection reason on file).</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Search Field:</b> Filters by name, email, or specialization.</li>
+              <li><b>Total Badge:</b> Count of pending applications.</li>
+              <li><b>Experience Column:</b> Years of experience declared on the application, in place of the Status column.</li>
+              <li><b>Approve / Reject / View Buttons:</b> Same confirmation-dialog behavior as the All Instructors list.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Instructor Details</h2>
+            <p class="opacity-70 mb-3">The full profile view for a single instructor, opened from either instructor list.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Header:</b> Photo, name, Approved/Rejected/Pending badge, specialization badge.</li>
+              <li><b>Contact Summary:</b> Email, phone, years of experience.</li>
+              <li><b>Performance Summary:</b> Total Courses, Total Enrollments, Total Revenue (lifetime completed payments across the instructor's courses), Published Courses, Pending Courses.</li>
+              <li><b>Approval / Rejection Reason Alert:</b> Shows the admin's recorded note from the last approve/reject action, when present.</li>
+              <li><b>Approve / Reject / Login as Instructor / Edit Details Buttons:</b> Same actions as the list view.</li>
+              <li><b>Profile Tab:</b> Bio, Highest Degree, Field of Study, Years of Experience, Previous Experience, Certifications, contact details, social links (LinkedIn/Twitter/Facebook/YouTube), a Download Resume link, Member Since, and Last Updated.</li>
+              <li><b>Courses Tab:</b> Table of every course the instructor owns &mdash; thumbnail, title, category, status badge, price, enrollment count, created date, and a View link into Course Details.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Edit Instructor</h2>
+            <p class="opacity-70 mb-3">The admin-side edit form for an instructor's account.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Full Name, Email Address:</b> Required identity fields.</li>
+              <li><b>Phone Number, Specialization:</b> Optional contact/profile fields.</li>
+              <li><b>Years of Experience:</b> Numeric field.</li>
+              <li><b>New Password / Confirm Password:</b> Optional &mdash; leave blank to keep the current password.</li>
+              <li><b>Short Bio:</b> Textarea shown on the instructor's public profile.</li>
+              <li><b>LinkedIn / Twitter / Facebook / YouTube:</b> Optional social profile URLs.</li>
+              <li><b>Approval Status:</b> Dropdown &mdash; Approved, or Pending/Rejected.</li>
+              <li><b>Approval Notes:</b> Free-text note recorded when the status is set to Approved.</li>
+              <li><b>Rejection Reason:</b> Free-text note recorded when the status is not Approved.</li>
+              <li><b>Save Changes / Cancel:</b> Submits the form or returns to Instructor Details without saving.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">All Students</h2>
+            <p class="opacity-70 mb-3">A searchable table of every student account.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/admin/students.jpg" alt="Admin All Students table" />
+              <figcaption>All Students: enrollment, completion, and spend columns.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Search Field:</b> Matches against student name or email.</li>
+              <li><b>Total Badge:</b> Total student count.</li>
+              <li><b>Student Column:</b> Avatar, name, email.</li>
+              <li><b>Enrollments Column:</b> Total enrollment count for the student.</li>
+              <li><b>Completed Column:</b> Count of the student's completed courses.</li>
+              <li><b>Total Spent Column:</b> Sum of the student's completed payments.</li>
+              <li><b>Joined Date Column:</b> Account creation date.</li>
+              <li><b>Login as Student / Edit / View Buttons:</b> Impersonate, open Edit Student, or open Student Details.</li>
+              <li><b>Pagination:</b> 20 students per page.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Student Details</h2>
+            <p class="opacity-70 mb-3">The full profile view for a single student.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Header:</b> Photo, name, email, phone.</li>
+              <li><b>Login as Student / Edit Details Buttons.</b></li>
+              <li><b>Stat Cards:</b> Total Courses, Completed, Completion Rate, Average Score (always 0%, as quiz/assignment score aggregation into this metric is not yet wired in).</li>
+              <li><b>Profile Tab:</b> Contact information and account dates (Member Since, Last Updated).</li>
+              <li><b>Enrollments Tab:</b> Table of every enrollment &mdash; course, instructor, status badge, progress bar with lesson counts, amount paid and payment method, enrolled date.</li>
+              <li><b>Reviews Tab:</b> List of every review the student has written, with star rating, comment, and date.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Edit Student</h2>
+            <p class="opacity-70 mb-3">The admin-side edit form for a student's account.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Full Name, Email Address:</b> Required identity fields.</li>
+              <li><b>Phone Number:</b> General phone field.</li>
+              <li><b>Phone (E.164 / International):</b> Secondary, internationally-formatted phone field used by SMS/OTP features.</li>
+              <li><b>New Password / Confirm Password:</b> Optional &mdash; leave blank to keep the current password.</li>
+              <li><b>Save Changes / Cancel.</b></li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">User Management (Unlinked)</h2>
+            <p class="opacity-70 mb-3">A generic list-all-users screen backed by a working controller (<code>/admin/users</code>) but not present anywhere in the sidebar navigation, and its Blade views are not currently included in the codebase &mdash; visiting it will error until the views are added back. Intended behavior based on the controller: list every user regardless of role with their assigned roles, view a single user's detail, and permanently delete a user (blocked for the admin's own account).</p>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Impersonation ("Login as")</h2>
+            <p class="opacity-70 mb-3">A one-click mechanism, available from the Instructors and Students lists/detail pages, that lets an admin view the platform exactly as a specific user sees it.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Login as Instructor / Login as Student Button:</b> Logs the admin into the target account (approved instructors only) and redirects to that role's dashboard, while remembering the original admin session for return.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Account Deletion Requests</h2>
+            <p class="opacity-70 mb-3">The queue of self-service account-deletion requests submitted by students and instructors from their own Settings pages, awaiting admin review.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Pending / Approved / Rejected Stat Cards:</b> Counts by request status.</li>
+              <li><b>Status Tabs:</b> All Requests, Pending Approval (each with a live count).</li>
+              <li><b>Status Filter:</b> All, Pending, Approved, Rejected.</li>
+              <li><b>Role Filter:</b> All, Students (with count), Instructors (with count), Admins (with count).</li>
+              <li><b>User Column:</b> Requesting user's name and email.</li>
+              <li><b>Role Column:</b> Badge showing the account role.</li>
+              <li><b>Requested At Column:</b> Date and time the request was submitted.</li>
+              <li><b>Status Column:</b> Color-coded badge.</li>
+              <li><b>Processed By Column:</b> Name of the admin who approved/rejected the request and when, or a dash if still pending.</li>
+              <li><b>Notes Column:</b> Any note left when the request was processed.</li>
+              <li><b>Approve Button:</b> Confirms deletion; on confirmation, permanently deletes the user and all related data.</li>
+              <li><b>Reject Button:</b> Opens a prompt requiring a rejection reason (up to 500 characters) before saving.</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/admin/dashboard.html" class="link link-hover opacity-70">&larr; Dashboard</a>
+          <a href="/admin/courses.html" class="link link-primary">Courses &amp; Bundles &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard &amp; Navigation &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Student</a></li><li>Dashboard &amp; Navigation</li></ul></div>
+        <span class="badge badge-info badge-outline mb-3">Phase 1 &middot; Student</span>
+        <h1 class="text-3xl font-bold mb-2">Dashboard &amp; Navigation</h1>
+        <p class="opacity-70 mb-8">The student dashboard is the central landing page after login, summarizing course progress, recent activity, and quick links into the rest of the platform. On mobile widths, the desktop dashboard layout is replaced by a dedicated app-style home screen with its own search, quick actions, and course discovery widgets.</p>
+
+        <div class="grid sm:grid-cols-2 gap-4 mb-10">
+          <figure class="doc-shot">
+            <img src="/assets/img/student/dashboard-1.jpg" alt="Student dashboard top section with profile widget, sidebar navigation and key metrics" />
+            <figcaption>Dashboard top: profile widget, sidebar navigation, and key metrics summary bar.</figcaption>
+          </figure>
+          <figure class="doc-shot">
+            <img src="/assets/img/student/dashboard-2.jpg" alt="Student dashboard recent enrollments and quick actions" />
+            <figcaption>Recent Enrollments feed and Quick Actions card.</figcaption>
+          </figure>
+        </div>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Profile Widget</h2>
+            <p class="opacity-70 mb-3">Sits at the top of the sidebar and identifies the signed-in learner across every page.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Profile Photo:</b> Circular avatar showing the student's uploaded profile picture, or a default placeholder image if none has been set.</li>
+              <li><b>Full Name:</b> The student's display name.</li>
+              <li><b>Role Badge:</b> Static label reading "Student" beneath the name.</li>
+              <li><b>Status Badge:</b> A checkmark "Active" badge confirming the account is in good standing.</li>
+              <li><b>Menu Toggle:</b> Collapsible "Menu" button (with hamburger icon) that expands or collapses the navigation list on smaller screens.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Primary Navigation Sidebar</h2>
+            <p class="opacity-70 mb-3">The main sidebar menu, listed here in the exact order it appears on screen, giving direct access to every section of the student portal.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Dashboard:</b> Returns to the main dashboard/landing page.</li>
+              <li><b>Notifications:</b> Opens the notifications center for platform and course alerts.</li>
+              <li><b>AI Assistant:</b> Opens the AI chat assistant for learning help.</li>
+              <li><b>Messages:</b> Opens direct messaging, with a red badge indicator that appears when unread chats are pending.</li>
+              <li><b>My Courses:</b> Opens the list of enrolled courses.</li>
+              <li><b>My Assignments:</b> Opens the assignment tracking page across all courses.</li>
+              <li><b>My Quiz Attempts:</b> Opens the history of quiz attempts across all courses.</li>
+              <li><b>Certificates:</b> Opens the list of earned course completion certificates.</li>
+              <li><b>Payment History:</b> Opens the record of course payments and receipts.</li>
+              <li><b>My Points:</b> Opens the points balance and history page.</li>
+              <li><b>Point Catalog:</b> Opens the catalog of rewards redeemable with earned points.</li>
+              <li><b>Referrals:</b> Opens the referral program page.</li>
+              <li><b>Install App:</b> Conditional item (hidden until the browser reports the platform is installable) that triggers the "Add to Home Screen" / PWA install prompt.</li>
+              <li><b>Settings:</b> Opens account settings (profile, password, notification preferences).</li>
+              <li><b>Logout:</b> Signs the student out of the account.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Mobile Bottom Navigation</h2>
+            <p class="opacity-70 mb-3">A four-item tab bar fixed to the bottom of the screen on mobile widths, replacing the sidebar for primary navigation.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Home:</b> Returns to the student dashboard.</li>
+              <li><b>Courses:</b> Opens the My Courses list.</li>
+              <li><b>Wishlist:</b> Opens the list of courses the student has favorited.</li>
+              <li><b>Profile:</b> Opens the student's profile page.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Key Metrics Summary Bar</h2>
+            <p class="opacity-70 mb-3">A row of stat tiles on the desktop dashboard giving an at-a-glance summary of the student's learning activity.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Enrolled Courses:</b> Total count of courses with an approved or completed enrollment.</li>
+              <li><b>Completed:</b> Count of courses the student has finished.</li>
+              <li><b>Pending:</b> Count of enrollments still awaiting instructor/admin approval.</li>
+              <li><b>Total Lessons:</b> Sum of all lessons across the student's enrolled courses.</li>
+              <li><b>My Points:</b> Current points balance, formatted with thousands separators; the tile doubles as a link into the Points page.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Recent Enrollments</h2>
+            <p class="opacity-70 mb-3">A "Recent Activity" feed listing the student's five most recently enrolled courses.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Course Title:</b> Clickable link that opens the course directly in the Course Player.</li>
+              <li><b>Instructor Name:</b> Name of the course's instructor, or a generic "Instructor" label if unavailable.</li>
+              <li><b>Lesson Count:</b> Number of lessons contained in that course.</li>
+              <li><b>Enrolled Time:</b> Relative timestamp (e.g. "3 days ago") showing when the enrollment occurred.</li>
+              <li><b>Empty State:</b> "No enrollments yet" message with an inline link to browse courses when the student has no recent enrollments.</li>
+              <li><b>View All Courses Button:</b> Appears when at least one enrollment exists; links through to the full My Courses list.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Quick Actions</h2>
+            <p class="opacity-70 mb-3">An "Explore" card offering shortcuts to the most common next steps.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Browse All Courses Button:</b> Primary button linking to the public course catalog.</li>
+              <li><b>My Courses Button:</b> Secondary (outlined) button linking to the student's enrolled courses list.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Mobile Home Screen</h2>
+            <p class="opacity-70 mb-3">The app-shell version of the dashboard shown only on mobile widths, replacing the desktop stat/activity layout with a search-first, card-based home screen.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Header Greeting:</b> Student's avatar and name alongside the subtitle "Let's learn something new."</li>
+              <li><b>Notification Bell:</b> Icon button opening Notifications, with a red dot indicator when unread notifications exist.</li>
+              <li><b>Search Bar:</b> Text field for searching the course catalog, with a filter button that submits the search to the Browse Courses page.</li>
+              <li><b>Quick Action Grid:</b> Six icon shortcuts &mdash; Category (course catalog), My Courses, Reward (points catalog), Free Courses (catalog pre-filtered to free items), Events (event bookings), and Quiz (quiz attempts history).</li>
+              <li><b>Popular Courses Section:</b> Grid of up to eight published courses ranked by enrollment count, each card showing the course image, title, and price ("Free" or formatted price); a "See all" link opens the full Browse Courses page.</li>
+              <li><b>Empty State:</b> "No courses published yet" message when no published courses are available.</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/index.html" class="link link-hover opacity-70">&larr; Overview</a>
+          <a href="/student/courses.html" class="link link-primary">My Courses &amp; Course Player &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

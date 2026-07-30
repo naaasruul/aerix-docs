@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics &amp; Reviews &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Instructor</a></li><li>Analytics &amp; Reviews</li></ul></div>
+        <span class="badge badge-secondary badge-outline mb-3">Phase 2 &middot; Instructor</span>
+        <h1 class="text-3xl font-bold mb-2">Analytics &amp; Reviews</h1>
+        <p class="opacity-70 mb-8">This page group covers the instructor's performance dashboard &mdash; revenue, enrollment, and engagement metrics with charts &mdash; and the review-reply workflow for responding to student feedback.</p>
+
+        <article class="space-y-10">
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Performance Overview</h2>
+            <p class="opacity-70 mb-3">Headline stat cards summarizing revenue, students, enrollments, and ratings.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/analytics.jpg" alt="Instructor Performance Overview stat cards and trend charts" />
+              <figcaption>Performance Overview: stat cards and revenue/enrollment charts.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Total Revenue:</b> Lifetime completed earnings, with a percentage change versus the previous month.</li>
+              <li><b>Total Students:</b> Distinct student count, with new students gained this month and a percentage change.</li>
+              <li><b>Total Enrollments:</b> Combined enrollment count, with new enrollments this month.</li>
+              <li><b>Average Rating:</b> Average review rating, with the total review count.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Revenue &amp; Enrollment Charts</h2>
+            <p class="opacity-70 mb-3">Two twelve-month trend charts rendered with Chart.js.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Revenue Overview Chart:</b> Line chart of monthly instructor earnings over the last 12 months.</li>
+              <li><b>Enrollments Trend Chart:</b> Bar chart of monthly enrollment counts over the last 12 months.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Additional Stats</h2>
+            <p class="opacity-70 mb-3">A second row of summary metrics.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Completion Rate:</b> Percentage of enrollments that reached completed status.</li>
+              <li><b>Active Courses:</b> Count of published courses out of total courses.</li>
+              <li><b>Refund Rate:</b> Currently always shown as 0%, as refund tracking is not yet wired into this metric.</li>
+              <li><b>Monthly Revenue:</b> Earnings recorded in the current calendar month.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Top Performing Courses</h2>
+            <p class="opacity-70 mb-3">A ranked list of the instructor's five highest-revenue courses.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Rank:</b> Numbered position (#1-#5).</li>
+              <li><b>Course Title:</b> Name of the course.</li>
+              <li><b>Enrollments:</b> Total enrollment count for that course.</li>
+              <li><b>Revenue:</b> Total completed-payment earnings attributed to that course.</li>
+              <li><b>Rating:</b> Average review rating for that course.</li>
+              <li><b>Completion Bar:</b> Progress bar and percentage showing what share of enrolled students completed the course.</li>
+              <li><b>Empty State:</b> Message shown when there is no course performance data yet.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Student Engagement</h2>
+            <p class="opacity-70 mb-3">A breakdown of the instructor's student base by activity level.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Active Students:</b> Count and percentage of students with an approved or completed enrollment.</li>
+              <li><b>Completing Courses:</b> Count and percentage of students who have completed a course.</li>
+              <li><b>At-Risk Students:</b> Count and percentage of students whose enrollment is still pending.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Recent Activity (Analytics)</h2>
+            <p class="opacity-70 mb-3">A feed of the eight most recent enrollment and review events across the instructor's courses.</p>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Activity Item:</b> Icon, message (e.g. "X enrolled in..." or "X rated... N stars"), and a relative timestamp.</li>
+              <li><b>Empty State:</b> Message shown when there is no recent activity.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-xl font-semibold mb-2">Student Reviews</h2>
+            <p class="opacity-70 mb-3">The list of approved reviews left on the instructor's courses, with reply tools.</p>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/reviews.jpg" alt="Instructor Student Reviews list with reply tools" />
+              <figcaption>Student Reviews with star filters and reply tools.</figcaption>
+            </figure>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/review-reply-form.jpg" alt="Composing a reply to a review" />
+              <figcaption>Composing a reply to a review.</figcaption>
+            </figure>
+            <figure class="doc-shot mb-6">
+              <img src="/assets/img/instructor/review-reply-posted.jpg" alt="Reply shown under the review, with a confirmation" />
+              <figcaption>Reply shown under the review, with a confirmation.</figcaption>
+            </figure>
+            <ul class="field-list list-disc pl-5">
+              <li><b>Average Rating:</b> Stat card showing the mean rating with total review count.</li>
+              <li><b>Five-Star Reviews:</b> Stat card showing the count and percentage of 5-star reviews.</li>
+              <li><b>Total Reviews:</b> Stat card showing the overall review count.</li>
+              <li><b>Total Replies:</b> Stat card showing how many replies the instructor has posted.</li>
+              <li><b>Star Filter Buttons:</b> All, 5, 4, 3, 2, or 1 star, filtering the list client-side.</li>
+              <li><b>Review Card:</b> Student avatar and name, course title, star rating, date, and the review comment text.</li>
+              <li><b>Replies Section:</b> Shows every reply on the review, each labeled with an Instructor or Student badge and a date.</li>
+              <li><b>Reply Button:</b> Opens an inline reply form; hidden and replaced with a "You have replied" indicator once the instructor has already replied to that review.</li>
+              <li><b>Reply Textarea:</b> Field for composing a reply (up to 1000 characters).</li>
+              <li><b>Cancel / Send Reply Buttons:</b> Dismiss the form or submit the reply.</li>
+              <li><b>Empty State:</b> Message shown when the instructor has no reviews yet.</li>
+              <li><b>Pagination:</b> Page controls (6 per page).</li>
+            </ul>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="/instructor/events.html" class="link link-hover opacity-70">&larr; Event Builder &amp; Bookings</a>
+          <a href="/instructor/earnings.html" class="link link-primary">Earnings &amp; Withdrawals &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/theme.js"></script>
+  <script src="/assets/js/lightbox.js"></script>
+</body>
+</html>

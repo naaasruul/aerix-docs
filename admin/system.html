@@ -1,12 +1,13 @@
 <!doctype html>
 <html lang="en" data-theme="corporate">
 <head>
+  <base href="../" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>System Maintenance &amp; Updater &middot; AERIX LMS User Guide</title>
   <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="/assets/css/custom.css" />
+  <link rel="stylesheet" href="assets/css/custom.css" />
 </head>
 <body class="min-h-screen bg-base-200">
   <div class="drawer lg:drawer-open">
@@ -33,7 +34,7 @@
       </div>
 
       <main class="max-w-4xl mx-auto w-full px-6 py-10">
-        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="/index.html">Admin</a></li><li>System Maintenance &amp; Updater</li></ul></div>
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="index.html">Admin</a></li><li>System Maintenance &amp; Updater</li></ul></div>
         <span class="badge badge-error badge-outline mb-3">Phase 3 &middot; Admin</span>
         <h1 class="text-3xl font-bold mb-2">System Maintenance &amp; Updater</h1>
         <p class="opacity-70 mb-8">This page group covers the platform's operational tooling: server/environment health, cache and log management, a self-updater, financial/engagement reporting, the outbound broadcast-notification tool, and read-only oversight into every quiz attempt and assignment submission across the entire platform.</p>
@@ -43,7 +44,7 @@
             <h2 class="text-xl font-semibold mb-2">System Status</h2>
             <p class="opacity-70 mb-3">A live snapshot of the application environment, reachable from the System Maintenance sidebar dropdown.</p>
             <figure class="doc-shot mb-6">
-              <img src="/assets/img/admin/system-status.jpg" alt="Admin System Status overview" />
+              <img src="assets/img/admin/system-status.jpg" alt="Admin System Status overview" />
               <figcaption>System Status: environment overview, health checks, and performance insights.</figcaption>
             </figure>
             <ul class="field-list list-disc pl-5">
@@ -77,7 +78,7 @@
             <h2 class="text-xl font-semibold mb-2">System Updater</h2>
             <p class="opacity-70 mb-3">A self-update tool for applying pending database migrations and version bumps; not linked in the sidebar but reachable directly at <code>/admin/updater</code>.</p>
             <figure class="doc-shot mb-6">
-              <img src="/assets/img/admin/updater.jpg" alt="Admin System Updater page" />
+              <img src="assets/img/admin/updater.jpg" alt="Admin System Updater page" />
               <figcaption>System Updater: version comparison and update execution.</figcaption>
             </figure>
             <ul class="field-list list-disc pl-5">
@@ -122,7 +123,7 @@
             <h2 class="text-xl font-semibold mb-2">Learning Activity &mdash; Quiz Attempts</h2>
             <p class="opacity-70 mb-3">Read-only, platform-wide oversight of every quiz attempt taken by any student in any course (distinct from the instructor's own per-course quiz-attempt view).</p>
             <figure class="doc-shot mb-6">
-              <img src="/assets/img/admin/learning-quiz-attempts.jpg" alt="Admin Learning Activity Quiz Attempts table" />
+              <img src="assets/img/admin/learning-quiz-attempts.jpg" alt="Admin Learning Activity Quiz Attempts table" />
               <figcaption>Learning Activity: platform-wide quiz attempts oversight.</figcaption>
             </figure>
             <ul class="field-list list-disc pl-5">
@@ -138,7 +139,7 @@
             <h2 class="text-xl font-semibold mb-2">Learning Activity &mdash; Assignment Submissions</h2>
             <p class="opacity-70 mb-3">Read-only, platform-wide oversight of every assignment submission across all courses (distinct from the instructor's own grading queue).</p>
             <figure class="doc-shot mb-6">
-              <img src="/assets/img/admin/learning-assignment-submissions.jpg" alt="Admin Learning Activity Assignment Submissions table" />
+              <img src="assets/img/admin/learning-assignment-submissions.jpg" alt="Admin Learning Activity Assignment Submissions table" />
               <figcaption>Learning Activity: platform-wide assignment submissions oversight.</figcaption>
             </figure>
             <ul class="field-list list-disc pl-5">
@@ -151,7 +152,7 @@
           </section>
         </article>
 
-        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm"><a href="/admin/settings.html" class="link link-hover opacity-70">&larr; Platform Settings</a><a href="/index.html" class="link link-primary">Back to Overview &rarr;</a></div>
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm"><a href="admin/settings.html" class="link link-hover opacity-70">&larr; Platform Settings</a><a href="index.html" class="link link-primary">Back to Overview &rarr;</a></div>
       </main>
 
       <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
@@ -171,8 +172,8 @@
     </div>
   </div>
 
-  <script src="/assets/js/nav.js"></script>
-  <script src="/assets/js/theme.js"></script>
-  <script src="/assets/js/lightbox.js"></script>
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/lightbox.js"></script>
 </body>
 </html>

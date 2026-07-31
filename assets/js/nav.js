@@ -25,6 +25,7 @@ const AERIX_NAV = [
       { href: "student/payments-points.html", label: "Payments, Points & Catalog" , isNew: true},
       { href: "student/referral-wishlist.html", label: "Referrals & Wishlist" },
       { href: "student/settings.html", label: "Account Settings" },
+      { href: "student/mobile-version.html", label: "Mobile Version" , isNew: true},
     ],
   },
   {

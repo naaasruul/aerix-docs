@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+
+<head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile Version - AERIX LMS User Guide</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/custom.css" />
+</head>
+
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="index.html">Student</a></li><li>Mobile Version</li></ul></div>
+        <span class="badge badge-info badge-outline mb-3">Phase 1 &middot; Student</span>
+        <h1 class="text-3xl font-bold mb-2">Mobile Version</h1>
+        <p class="opacity-70 mb-8">On mobile widths, the student portal switches from the desktop sidebar layout to a dedicated app-style shell: a card-based home screen, a bottom tab bar, and single-column screens for every learning, rewards, and account flow. The three walkthroughs below cover the mobile home &amp; navigation shell, the end-to-end course access/learning flow, and the Points Wallet &amp; Profile Hub.</p>
+
+        <article class="space-y-14">
+          <section>
+            <h2 class="text-2xl font-bold mb-2">Home &amp; Navigation</h2>
+            <p class="opacity-70 mb-3">A tour of the mobile home screen, the My Courses list, and the Profile Hub, showing the daily engagement widgets that are unique to the mobile shell.</p>
+            <video controls class="w-full max-w-4xl mx-auto my-6 rounded-lg shadow">
+              <source src="https://naaasruul.github.io/aerix-docs/assets/videos/student/student_dashboard.mp4" type="video/mp4">
+              Your browser does not support HTML5 video.
+            </video>
+
+            <div class="space-y-8">
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Home Header &amp; Search</h3>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>AERIX Wordmark:</b> App branding pinned to the top-left of the header.</li>
+                  <li><b>Notification Bell:</b> Icon button opening Notifications.</li>
+                  <li><b>Points Chip:</b> Pill showing the student's current points balance beside the bell; tapping it opens the Points Wallet.</li>
+                  <li><b>Profile Avatar:</b> Circular avatar in the top-right corner, opening the Profile Hub.</li>
+                  <li><b>Search Courses Bar:</b> Text field for searching the catalog, paired with a filter icon button.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Daily Check-in</h3>
+                <p class="opacity-70 mb-3">A gamification card offering a small points reward for opening the app each day.</p>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Check-in Card:</b> Sun icon with "Daily Check-in" title and a "+N Points available" subtitle.</li>
+                  <li><b>Claim Button:</b> Primary action that awards the day's points; relabels to "Claimed" and becomes disabled once redeemed for the day.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Stats Row</h3>
+                <p class="opacity-70 mb-3">Three at-a-glance tiles summarizing the student's learning activity and rewards.</p>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Active Enrollments:</b> Flame/streak icon with the count of in-progress course enrollments.</li>
+                  <li><b>Completed:</b> Check-circle icon with the count of finished courses.</li>
+                  <li><b>Total Points:</b> Coin-stack icon with the student's current points balance.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Continue Learning</h3>
+                <p class="opacity-70 mb-3">Surfaces the student's most relevant enrollment directly on the home screen.</p>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Status Badge:</b> "Completed" or in-progress badge in the top-left of the card.</li>
+                  <li><b>Streak Icon:</b> Flame badge in the top-right corner.</li>
+                  <li><b>Course Title &amp; Status Line:</b> Course name with a short status caption (e.g. "All lessons complete").</li>
+                  <li><b>Progress Bar:</b> Fill bar paired with a percentage readout.</li>
+                  <li><b>Resume Course Button:</b> Full-width button opening the Course Player at the next incomplete item, or the finished course when already complete.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">My Courses (Mobile List)</h3>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Back Arrow:</b> Returns to the previous screen.</li>
+                  <li><b>Add Button:</b> "+" icon in the header linking to Browse Courses.</li>
+                  <li><b>Course Row:</b> Cover thumbnail, course title, "Instructor &middot; N lessons" caption, and a status pill ("Done" for completed courses, "Pending" while awaiting approval) or chevron for in-progress ones.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Profile Hub Shortcuts</h3>
+                <p class="opacity-70 mb-3">Scrolling the Profile Hub surfaces two shortcut groups beneath the profile header and points card.</p>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Rewards:</b> My Points, Point Catalog, Buy Points, and Referrals shortcuts.</li>
+                  <li><b>Account:</b> Payment History, Messages, Notifications, and Settings shortcuts.</li>
+                  <li><b>Logout:</b> Outlined button at the bottom of the hub that signs the student out.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-bold mb-2">Course Access &amp; Learning</h2>
+            <p class="opacity-70 mb-3">The full mobile journey from discovering a course through checkout, working the Course Player, and finishing with a certificate.</p>
+            <video controls class="w-full max-w-4xl mx-auto my-6 rounded-lg shadow">
+              <source src="https://naaasruul.github.io/aerix-docs/assets/videos/student/student_course_access.mp4" type="video/mp4">
+              Your browser does not support HTML5 video.
+            </video>
+
+            <div class="space-y-8">
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Quick Action Grid &amp; Recommendations</h3>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Quick Action Grid:</b> Row of icon shortcuts on the home screen, including Category, My Courses, Reward, Free Courses, AI Chat, and Quiz.</li>
+                  <li><b>Recommended for You:</b> Course cards (Beginner/level badge, cover image, title, price with a clock icon or "Free") below the quick actions, with a "See all" link through to Browse Courses.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Checkout</h3>
+                <p class="opacity-70 mb-3">The mobile enrollment/payment screen reached from a course's detail page.</p>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Course Summary Card:</b> Course thumbnail, title, instructor name, and price.</li>
+                  <li><b>Order Summary Card:</b> Line-item breakdown of the course and price, with a bolded Total.</li>
+                  <li><b>Complete Your Enrollment Button:</b> Sticky bottom action that submits the enrollment (and payment, for paid courses).</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Enrollment Confirmation</h3>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Success Toast &amp; Icon:</b> "You Have Successfully Enrolled In This Course!" toast alongside a checkmark heading, "Enrollment Successful!"</li>
+                  <li><b>Course Card:</b> Thumbnail, title, and instructor for the newly enrolled course.</li>
+                  <li><b>Access Course Button:</b> Primary action opening the Course Player immediately.</li>
+                  <li><b>Go to Dashboard Button:</b> Secondary (outlined) action returning to the home screen.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Course Player (Mobile)</h3>
+                <p class="opacity-70 mb-3">A single-column re-flow of the desktop Course Player, with the curriculum outline tucked behind a hamburger toggle.</p>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Header:</b> Sidebar-toggle icon, current item type icon and title, and a home-icon shortcut back to the dashboard.</li>
+                  <li><b>Lesson Completed Toast:</b> "Great job! Lesson marked as complete" confirmation after finishing a lesson video.</li>
+                  <li><b>Quiz Intro Cards:</b> Passing Score (trophy icon) and Total Questions (question-mark icon) shown as stacked stat cards before the quiz starts.</li>
+                  <li><b>Quiz Passed Toast:</b> "Congratulations! You passed the quiz" confirmation on submission.</li>
+                  <li><b>Quiz Question Review:</b> Per-question cards with a Correct/Incorrect badge; the correct option is highlighted with a check and star icon and an "(Correct Answer)" label.</li>
+                  <li><b>Assignment Form:</b> Submission Text textarea (optional) and an Upload Files control (up to 10 files, 10MB each), with a Submit Assignment button.</li>
+                  <li><b>Assignment Submitted Toast:</b> "Your assignment has been submitted successfully!" confirmation.</li>
+                  <li><b>Moving Forward Toast:</b> "Loading next item..." transition shown while the player auto-advances to the next curriculum item.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Course Completion</h3>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Course Completed Banner:</b> Gradient banner reading "Course Completed!" pinned above the final lesson, with a View Certificate button.</li>
+                  <li><b>Completed Pill:</b> Status badge confirming the lesson/course state at the bottom of the content pane.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-bold mb-2">Wallet &amp; Profile</h2>
+            <p class="opacity-70 mb-3">The Points Wallet, redemption history, Profile Hub, Messages, and account Settings screens as they appear on mobile.</p>
+            <video controls class="w-full max-w-4xl mx-auto my-6 rounded-lg shadow">
+              <source src="https://naaasruul.github.io/aerix-docs/assets/videos/student/student_profile.mp4" type="video/mp4">
+              Your browser does not support HTML5 video.
+            </video>
+
+            <div class="space-y-8">
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Points Wallet</h3>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Available Points Card:</b> Star icon with the current spendable balance, plus an "N earned all-time" pill.</li>
+                  <li><b>Redeem Button:</b> Shortcut into the Point Catalog to spend points.</li>
+                  <li><b>Refer Button:</b> Shortcut into the Referrals page to earn more points.</li>
+                  <li><b>Recent Activity:</b> Feed of point transactions, each row showing a directional icon (earned vs. spent), a description, the date, and a signed point amount; a "View All" link opens the full history.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">My Redemptions</h3>
+                <p class="opacity-70 mb-3">Reached from the Wallet, listing every reward the student has redeemed from the Point Catalog.</p>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Redemption Row:</b> Gift icon, reward name, "Coupon &middot; N pts &middot; date" caption.</li>
+                  <li><b>Status Badge:</b> "Pending" (or approved/fulfilled) label showing the redemption's review state.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Profile Hub</h3>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Profile Header:</b> Avatar, name, and email, with a gear-icon shortcut to Settings.</li>
+                  <li><b>Points Balance Card:</b> Current point total with a "Wallet" button linking into the Points Wallet.</li>
+                  <li><b>My Learning:</b> My Courses, Assignments, Quiz Attempts, and Certificates shortcuts.</li>
+                  <li><b>Rewards:</b> My Points and Point Catalog shortcuts.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Messages</h3>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Conversation Header:</b> Back arrow, the other participant's avatar/initial, name, and role (e.g. "Instructor").</li>
+                  <li><b>Message Bubbles:</b> Right-aligned bubbles for the student's own messages, each with a timestamp.</li>
+                  <li><b>Message Input:</b> Text field pinned to the bottom of the screen for composing a reply.</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-semibold mb-2">Settings &amp; Danger Zone</h3>
+                <ul class="field-list list-disc pl-5">
+                  <li><b>Notification Toggles:</b> Email Notifications, Course Reminders, Progress Reports, and Marketing Emails, each with a short description and an on/off switch.</li>
+                  <li><b>Danger Zone:</b> Delete Account card warning the action is permanent and cannot be undone, gated behind admin approval.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </article>
+
+        <div class="flex justify-between mt-12 pt-6 border-t border-base-300 text-sm">
+          <a href="student/settings.html" class="link link-hover opacity-70">&larr; Account Settings</a>
+          <a href="instructor/dashboard.html" class="link link-primary">Instructor Phase &rarr;</a>
+        </div>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+</body>
+
+</html>

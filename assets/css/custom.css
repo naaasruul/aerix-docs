@@ -150,6 +150,23 @@ article.space-y-10 > section p.opacity-70 {
   letter-spacing: 0.04em;
 }
 
+/* ---------- "New" badge (sidebar item labels) ---------- */
+
+.nav-badge-new {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 9999px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: rgb(220 38 38);
+  background: rgb(220 38 38 / 0.12);
+  vertical-align: middle;
+}
+
 /* ---------- Misc ---------- */
 
 .prose :where(h2):not(:where([class~="not-prose"] *)) {

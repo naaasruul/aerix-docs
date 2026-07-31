@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en" data-theme="corporate">
+
 <head>
   <base href="../" />
   <meta charset="UTF-8" />
@@ -9,6 +10,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="assets/css/custom.css" />
 </head>
+
 <body class="min-h-screen bg-base-200">
   <div class="drawer lg:drawer-open">
     <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
@@ -17,7 +19,10 @@
       <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
         <div class="flex-none lg:hidden">
           <label for="drawer-toggle" class="btn btn-square btn-ghost">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
           </label>
         </div>
         <div class="flex-1">
@@ -27,72 +32,117 @@
         <div class="flex-none">
           <label class="swap swap-rotate btn btn-ghost btn-circle">
             <input type="checkbox" id="theme-toggle" />
-            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
-            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path
+                d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z" />
+            </svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path
+                d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z" />
+            </svg>
           </label>
         </div>
       </div>
 
       <main class="max-w-4xl mx-auto w-full px-6 py-10">
-        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="index.html">Instructor</a></li><li>Points, Rewards &amp; Referrals</li></ul></div>
+        <div class="breadcrumbs text-sm mb-2">
+          <ul>
+            <li><a href="index.html">Instructor</a></li>
+            <li>Points, Rewards &amp; Referrals</li>
+          </ul>
+        </div>
         <span class="badge badge-secondary badge-outline mb-3">Phase 2 &middot; Instructor</span>
         <h1 class="text-3xl font-bold mb-2">Points, Rewards &amp; Referrals</h1>
-        <p class="opacity-70 mb-8">Instructors take part in the same platform-wide points/gamification system as students: they earn points for getting a course approved, for daily check-ins, and for inviting new students through a personal referral link, then can spend those points in the reward catalog or top up their balance directly through ToyyibPay. This uses the same underlying points ledger, catalog, and referral engine as the student side &mdash; just surfaced on the instructor dashboard with instructor-specific earning rules.</p>
+        <video class="w-full max-w-4xl mx-auto rounded-lg my-6 shadow" controls >
+          <source src="../assets/videos/point_referral_for_instructors.mp4" type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
+        <p class="opacity-70 mb-8">Instructors take part in the same platform-wide points/gamification system as
+          students: they earn points for getting a course approved, for daily check-ins, and for inviting new students
+          through a personal referral link, then can spend those points in the reward catalog or top up their balance
+          directly through ToyyibPay. This uses the same underlying points ledger, catalog, and referral engine as the
+          student side &mdash; just surfaced on the instructor dashboard with instructor-specific earning rules.</p>
 
         <article class="space-y-10">
           <section>
             <h2 class="text-xl font-semibold mb-2">My Points Wallet</h2>
-            <p class="opacity-70 mb-3">The instructor's points dashboard: current balance, lifetime earning/spending totals, the daily check-in reward, the list of active earning rules, and a full transaction ledger.</p>
+            <p class="opacity-70 mb-3">The instructor's points dashboard: current balance, lifetime earning/spending
+              totals, the daily check-in reward, the list of active earning rules, and a full transaction ledger.</p>
             <figure class="doc-shot mb-6">
-              <img src="assets/img/instructor/points.jpg" alt="Instructor Points Wallet showing balance, daily check-in, and earning rules" />
-              <figcaption>My Points Wallet &mdash; balance tiles, Buy Points/Redeem actions, and daily check-in.</figcaption>
+              <img src="assets/img/instructor/points.jpg"
+                alt="Instructor Points Wallet showing balance, daily check-in, and earning rules" />
+              <figcaption>My Points Wallet &mdash; balance tiles, Buy Points/Redeem actions, and daily check-in.
+              </figcaption>
             </figure>
             <ul class="field-list list-disc pl-5">
-              <li><b>Current Balance:</b> Stat tile showing the points the instructor has available to spend right now.</li>
+              <li><b>Current Balance:</b> Stat tile showing the points the instructor has available to spend right now.
+              </li>
               <li><b>Lifetime Earned:</b> Stat tile showing the total points earned since the account was created.</li>
               <li><b>Lifetime Spent:</b> Stat tile showing the total points redeemed to date.</li>
-              <li><b>Buy Points:</b> Button linking to the Buy Points screen to purchase additional points via ToyyibPay.</li>
+              <li><b>Buy Points:</b> Button linking to the Buy Points screen to purchase additional points via
+                ToyyibPay.</li>
               <li><b>Redeem:</b> Button linking to the Point Catalog to spend points on rewards.</li>
-              <li><b>Daily Check-in:</b> Action card awarding bonus points for a once-per-day check-in; the button reads "Check in now" and becomes disabled and labeled "Checked in today" once claimed for the day.</li>
-              <li><b>Ways to Earn Points:</b> Panel listing every active platform-wide earning rule with its point value, including instructor-specific ones &mdash; <i>Course Approved (Instructor)</i> for getting a submitted course approved and <i>Referral Bonus (Inviter)</i> for a successful referral &mdash; alongside the same general rules students see, such as Complete a Course, Pass a Quiz, Complete a Lesson, and Daily Check-in.</li>
+              <li><b>Daily Check-in:</b> Action card awarding bonus points for a once-per-day check-in; the button reads
+                "Check in now" and becomes disabled and labeled "Checked in today" once claimed for the day.</li>
+              <li><b>Ways to Earn Points:</b> Panel listing every active platform-wide earning rule with its point
+                value, including instructor-specific ones &mdash; <i>Course Approved (Instructor)</i> for getting a
+                submitted course approved and <i>Referral Bonus (Inviter)</i> for a successful referral &mdash;
+                alongside the same general rules students see, such as Complete a Course, Pass a Quiz, Complete a
+                Lesson, and Daily Check-in.</li>
               <li><b>Date:</b> Ledger column showing when each point transaction occurred.</li>
               <li><b>Type:</b> Ledger column showing the transaction category (e.g. Earn, Redeem, Referral bonus).</li>
-              <li><b>Description:</b> Ledger column with a short note on what triggered the transaction (e.g. "Referral bonus for inviting &lt;student name&gt;").</li>
-              <li><b>Points:</b> Ledger column showing the point amount, shown in green with a plus sign for credits and in red for debits.</li>
-              <li><b>Balance After:</b> Ledger column showing the running point balance immediately after the transaction.</li>
+              <li><b>Description:</b> Ledger column with a short note on what triggered the transaction (e.g. "Referral
+                bonus for inviting &lt;student name&gt;").</li>
+              <li><b>Points:</b> Ledger column showing the point amount, shown in green with a plus sign for credits and
+                in red for debits.</li>
+              <li><b>Balance After:</b> Ledger column showing the running point balance immediately after the
+                transaction.</li>
               <li><b>Pagination:</b> Page controls for browsing older ledger entries (20 per page).</li>
             </ul>
           </section>
 
           <section>
             <h2 class="text-xl font-semibold mb-2">Buy Points</h2>
-            <p class="opacity-70 mb-3">Lets an instructor purchase point bundles that top up their wallet instantly through the payment gateway &mdash; the exact same package catalog and ToyyibPay checkout flow used on the student side.</p>
+            <p class="opacity-70 mb-3">Lets an instructor purchase point bundles that top up their wallet instantly
+              through the payment gateway &mdash; the exact same package catalog and ToyyibPay checkout flow used on the
+              student side.</p>
             <figure class="doc-shot mb-6">
-              <img src="assets/img/instructor/points-packages.jpg" alt="Instructor Buy Points page showing purchasable point bundle cards" />
+              <img src="assets/img/instructor/points-packages.jpg"
+                alt="Instructor Buy Points page showing purchasable point bundle cards" />
               <figcaption>Buy Points &mdash; purchasable point bundle cards (shared catalog with students).</figcaption>
             </figure>
             <ul class="field-list list-disc pl-5">
               <li><b>Back to Wallet Link:</b> Returns to My Points Wallet.</li>
-              <li><b>Package Card:</b> Displays the bundle's total point value, package name, and any bonus points included on top of the base amount.</li>
+              <li><b>Package Card:</b> Displays the bundle's total point value, package name, and any bonus points
+                included on top of the base amount.</li>
               <li><b>Price:</b> The purchase price of the package shown in the configured currency.</li>
-              <li><b>Buy Now:</b> Button that starts a checkout session (via ToyyibPay) to purchase the selected package; on completion the instructor is returned to their own wallet and packages screen rather than the student one.</li>
-              <li><b>Empty State:</b> "No Packages Available" message shown when the admin has not configured any active point packages.</li>
+              <li><b>Buy Now:</b> Button that starts a checkout session (via ToyyibPay) to purchase the selected
+                package; on completion the instructor is returned to their own wallet and packages screen rather than
+                the student one.</li>
+              <li><b>Empty State:</b> "No Packages Available" message shown when the admin has not configured any active
+                point packages.</li>
             </ul>
           </section>
 
           <section>
             <h2 class="text-xl font-semibold mb-2">Point Catalog</h2>
-            <p class="opacity-70 mb-3">Displays the rewards available for purchase with accumulated points &mdash; the same catalog students redeem from, since catalog items are not role-restricted.</p>
+            <p class="opacity-70 mb-3">Displays the rewards available for purchase with accumulated points &mdash; the
+              same catalog students redeem from, since catalog items are not role-restricted.</p>
             <figure class="doc-shot mb-6">
-              <img src="assets/img/instructor/catalog.jpg" alt="Instructor Point Catalog showing reward items with point costs" />
+              <img src="assets/img/instructor/catalog.jpg"
+                alt="Instructor Point Catalog showing reward items with point costs" />
               <figcaption>Point Catalog &mdash; rewards redeemable with points.</figcaption>
             </figure>
             <ul class="field-list list-disc pl-5">
               <li><b>Points Available:</b> Badge showing the instructor's current spendable point balance.</li>
               <li><b>My Redemptions:</b> Link to the redemption history screen to review past redemptions.</li>
-              <li><b>Catalog Item Card:</b> Displays the reward's image (if set), title, description, and point cost.</li>
-              <li><b>Stock Remaining:</b> Shown on items with a limited quantity, indicating how many units are left.</li>
-              <li><b>Redeem:</b> Button that spends the item's point cost from the instructor's balance after a confirmation prompt; it is disabled and relabeled "Not enough points" when the balance is insufficient, or automatically disabled when the item is out of stock.</li>
+              <li><b>Catalog Item Card:</b> Displays the reward's image (if set), title, description, and point cost.
+              </li>
+              <li><b>Stock Remaining:</b> Shown on items with a limited quantity, indicating how many units are left.
+              </li>
+              <li><b>Redeem:</b> Button that spends the item's point cost from the instructor's balance after a
+                confirmation prompt; it is disabled and relabeled "Not enough points" when the balance is insufficient,
+                or automatically disabled when the item is out of stock.</li>
             </ul>
           </section>
 
@@ -100,40 +150,57 @@
             <h2 class="text-xl font-semibold mb-2">My Redemptions</h2>
             <p class="opacity-70 mb-3">Tracks the fulfillment status of every reward the instructor has redeemed.</p>
             <figure class="doc-shot mb-6">
-              <img src="assets/img/instructor/redemption-history.jpg" alt="Instructor Redemption History table, showing empty state" />
+              <img src="assets/img/instructor/redemption-history.jpg"
+                alt="Instructor Redemption History table, showing empty state" />
               <figcaption>My Redemptions &mdash; redeemed items and fulfillment status.</figcaption>
             </figure>
             <ul class="field-list list-disc pl-5">
               <li><b>Back to Catalog Link:</b> Returns to the Point Catalog.</li>
-              <li><b>Item:</b> Table column showing the redeemed catalog item's title, or "Deleted item" if it has since been removed.</li>
+              <li><b>Item:</b> Table column showing the redeemed catalog item's title, or "Deleted item" if it has since
+                been removed.</li>
               <li><b>Points Spent:</b> Table column showing how many points were deducted for the redemption.</li>
-              <li><b>Status:</b> Table column with a badge showing Pending, Fulfilled, or another fulfillment state.</li>
+              <li><b>Status:</b> Table column with a badge showing Pending, Fulfilled, or another fulfillment state.
+              </li>
               <li><b>Redeemed On:</b> Table column showing the date the redemption was requested.</li>
               <li><b>Notes:</b> Table column showing any fulfillment notes left by staff, or a dash if none.</li>
-              <li><b>Empty State:</b> "No redemptions yet" message shown when the instructor hasn't redeemed anything.</li>
+              <li><b>Empty State:</b> "No redemptions yet" message shown when the instructor hasn't redeemed anything.
+              </li>
               <li><b>Pagination:</b> Page controls for browsing older redemptions (20 per page).</li>
             </ul>
           </section>
 
           <section>
             <h2 class="text-xl font-semibold mb-2">Referral Program</h2>
-            <p class="opacity-70 mb-3">Gives the instructor a personal invite link/code to share with prospective students and tracks who signed up through it and the rewards earned. This reuses the platform's single referral engine end to end: the instructor's link points to the normal student registration page, and both sides are rewarded once the invited student's first enrollment is approved (the same deferred, anti-farming trigger used for student-to-student referrals) &mdash; rather than instructors referring other instructors.</p>
+            <p class="opacity-70 mb-3">Gives the instructor a personal invite link/code to share with prospective
+              students and tracks who signed up through it and the rewards earned. This reuses the platform's single
+              referral engine end to end: the instructor's link points to the normal student registration page, and both
+              sides are rewarded once the invited student's first enrollment is approved (the same deferred,
+              anti-farming trigger used for student-to-student referrals) &mdash; rather than instructors referring
+              other instructors.</p>
             <figure class="doc-shot mb-6">
-              <img src="assets/img/instructor/referral.jpg" alt="Instructor Referral Program page showing referral link, code, and stats" />
+              <img src="assets/img/instructor/referral.jpg"
+                alt="Instructor Referral Program page showing referral link, code, and stats" />
               <figcaption>Referral Program &mdash; invite link/code and referral stats.</figcaption>
             </figure>
             <ul class="field-list list-disc pl-5">
-              <li><b>Your Referral Link:</b> Read-only text field containing the instructor's unique student sign-up link (<code>/register?ref=CODE</code>) to share with prospective students.</li>
+              <li><b>Your Referral Link:</b> Read-only text field containing the instructor's unique student sign-up
+                link (<code>/register?ref=CODE</code>) to share with prospective students.</li>
               <li><b>Copy Link:</b> Button that copies the referral link to the clipboard.</li>
-              <li><b>Referral Code:</b> The instructor's short invite code, shown as an alternative to the full link.</li>
-              <li><b>Students Invited:</b> Stat tile showing the total number of students who have signed up through the instructor's link or code.</li>
-              <li><b>Rewarded Referrals:</b> Stat tile showing how many of those referrals have been confirmed and rewarded (i.e. the invited student's enrollment was approved).</li>
-              <li><b>Points Earned:</b> Stat tile showing the total points credited to the instructor from successful referrals.</li>
+              <li><b>Referral Code:</b> The instructor's short invite code, shown as an alternative to the full link.
+              </li>
+              <li><b>Students Invited:</b> Stat tile showing the total number of students who have signed up through the
+                instructor's link or code.</li>
+              <li><b>Rewarded Referrals:</b> Stat tile showing how many of those referrals have been confirmed and
+                rewarded (i.e. the invited student's enrollment was approved).</li>
+              <li><b>Points Earned:</b> Stat tile showing the total points credited to the instructor from successful
+                referrals.</li>
               <li><b>Student:</b> Table column showing the name of the invited student.</li>
               <li><b>Status:</b> Table column with a badge showing whether the referral is Pending or Rewarded.</li>
-              <li><b>Your Reward:</b> Table column showing the points credited for a rewarded referral, or a dash if not yet rewarded.</li>
+              <li><b>Your Reward:</b> Table column showing the points credited for a rewarded referral, or a dash if not
+                yet rewarded.</li>
               <li><b>Invited On:</b> Table column showing the date the student joined through the referral link.</li>
-              <li><b>Empty State:</b> "No referrals yet" message shown when nobody has signed up through the instructor's link.</li>
+              <li><b>Empty State:</b> "No referrals yet" message shown when nobody has signed up through the
+                instructor's link.</li>
             </ul>
           </section>
         </article>
@@ -165,4 +232,5 @@
   <script src="assets/js/theme.js"></script>
   <script src="assets/js/lightbox.js"></script>
 </body>
+
 </html>

@@ -38,6 +38,7 @@ const AERIX_NAV = [
       { href: "instructor/events.html", label: "Event Builder & Bookings" },
       { href: "instructor/analytics-reviews.html", label: "Analytics & Reviews" },
       { href: "instructor/earnings.html", label: "Earnings & Withdrawals" },
+      { href: "instructor/points-rewards.html", label: "Points, Rewards & Referrals" },
       { href: "instructor/messages.html", label: "Messages & Notifications" },
       { href: "instructor/settings.html", label: "Settings" },
     ],

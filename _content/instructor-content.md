@@ -437,7 +437,63 @@ The withdrawal request form and history.
 - **Empty State:** Message shown when no withdrawals have been requested yet.
 - **Pagination:** Page controls (10 per page).
 
-## 8. Messages & Notifications
+## 8. Points, Rewards & Referrals
+
+Route: `/instructor/points` (GET, view) · `/instructor/points/check-in` (POST) · `/instructor/points/packages` (GET) · `/instructor/catalog` (GET) · `/instructor/catalog/{catalogItem}/redeem` (POST) · `/instructor/catalog/redemptions` (GET) · `/instructor/referral` (GET).
+
+Instructors take part in the same platform-wide points/gamification system as students: they earn points for getting a course approved, for daily check-ins, and for inviting new students through a personal referral link, then can spend those points in the reward catalog or top up their balance directly through ToyyibPay. This reuses the same underlying points ledger, catalog, and referral engine as the student side, just surfaced on the instructor dashboard with instructor-specific earning rules.
+
+### My Points Wallet
+The instructor's points dashboard: current balance, lifetime earning/spending totals, the daily check-in reward, the list of active earning rules, and a full transaction ledger.
+- **Current Balance:** Stat tile showing the points the instructor has available to spend right now.
+- **Lifetime Earned:** Stat tile showing the total points earned since the account was created.
+- **Lifetime Spent:** Stat tile showing the total points redeemed to date.
+- **Buy Points:** Button linking to the Buy Points screen to purchase additional points via ToyyibPay.
+- **Redeem:** Button linking to the Point Catalog to spend points on rewards.
+- **Daily Check-in:** Action card awarding bonus points for a once-per-day check-in; the button reads "Check in now" and becomes disabled and labeled "Checked in today" once claimed for the day.
+- **Ways to Earn Points:** Panel listing every active platform-wide earning rule with its point value, including instructor-specific ones — Course Approved (Instructor) for getting a submitted course approved and Referral Bonus (Inviter) for a successful referral — alongside the same general rules students see, such as Complete a Course, Pass a Quiz, Complete a Lesson, and Daily Check-in.
+- **Ledger Table:** Date, Type, Description, signed Points (green credit / red debit), and running Balance After for every transaction.
+- **Pagination:** Page controls for browsing older ledger entries (20 per page).
+
+### Buy Points
+Lets an instructor purchase point bundles that top up their wallet instantly through the payment gateway — the exact same package catalog and ToyyibPay checkout flow used on the student side.
+- **Back to Wallet Link:** Returns to My Points Wallet.
+- **Package Card:** Displays the bundle's total point value, package name, and any bonus points included on top of the base amount.
+- **Price:** The purchase price of the package shown in the configured currency.
+- **Buy Now:** Button that starts a checkout session (via ToyyibPay) to purchase the selected package; on completion the instructor is redirected back to their own wallet/packages screens rather than the student ones.
+- **Empty State:** "No Packages Available" message shown when the admin has not configured any active point packages.
+
+### Point Catalog
+Displays the rewards available for purchase with accumulated points — the same catalog students redeem from, since catalog items are not role-restricted.
+- **Points Available:** Badge showing the instructor's current spendable point balance.
+- **My Redemptions:** Link to the redemption history screen.
+- **Catalog Item Card:** Reward image (if set), title, description, and point cost.
+- **Stock Remaining:** Shown on items with a limited quantity.
+- **Redeem:** Button that spends the item's point cost after a confirmation prompt; disabled and relabeled "Not enough points" when the balance is insufficient, or disabled when out of stock.
+
+### My Redemptions
+Tracks the fulfillment status of every reward the instructor has redeemed.
+- **Back to Catalog Link:** Returns to the Point Catalog.
+- **Item:** Redeemed catalog item's title, or "Deleted item" if since removed.
+- **Points Spent:** Points deducted for the redemption.
+- **Status:** Badge — Pending, Fulfilled, or another fulfillment state.
+- **Redeemed On:** Date the redemption was requested.
+- **Notes:** Any fulfillment notes left by staff, or a dash if none.
+- **Empty State:** "No redemptions yet" message.
+- **Pagination:** Page controls (20 per page).
+
+### Referral Program
+Gives the instructor a personal invite link/code to share with prospective students and tracks who signed up through it and the rewards earned. This reuses the platform's single referral engine end to end: the instructor's link points to the normal student registration page, and both sides are rewarded once the invited student's first enrollment is approved (the same deferred, anti-farming trigger used for student-to-student referrals) — rather than instructors referring other instructors.
+- **Your Referral Link:** Read-only field with the instructor's unique student sign-up link (`/register?ref=CODE`).
+- **Copy Link:** Copies the referral link to the clipboard.
+- **Referral Code:** The instructor's short invite code, as an alternative to the full link.
+- **Students Invited:** Stat tile — total students who signed up through the link/code.
+- **Rewarded Referrals:** Stat tile — referrals confirmed and rewarded (invited student's enrollment approved).
+- **Points Earned:** Stat tile — total points credited from successful referrals.
+- **Referral Table:** Student name, Status (Pending/Rewarded) badge, Your Reward (points or dash), and Invited On date.
+- **Empty State:** "No referrals yet" message shown when nobody has signed up through the instructor's link.
+
+## 9. Messages & Notifications
 
 Route: `/instructor/messages` (inbox) · `/instructor/messages/requests` (pending requests) · `/instructor/messages/{conversation}` (thread) · `/instructor/notifications` (list) · `/instructor/notifications/{id}/read` (GET) · `/instructor/notifications/read-all` (GET).
 
@@ -481,7 +537,7 @@ The instructor's platform notification feed.
 - **Empty State:** "All Caught Up!" message shown when there are no notifications.
 - **Pagination:** Page controls (15 per page).
 
-## 9. Settings
+## 10. Settings
 
 Route: `/instructor/settings` (GET, view) · `/instructor/settings/profile` (PUT) · `/instructor/settings/password` (PUT) · `/instructor/settings/notifications` (PUT) · `/instructor/settings/account` (DELETE).
 

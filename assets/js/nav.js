@@ -83,7 +83,7 @@ function renderSidebar() {
     for (const item of section.items) {
       const resolved = new URL(item.href, document.baseURI).pathname.replace(/\/+$/, "");
       const isActive = resolved === current;
-      const newBadge = item.isNew ? `<span class="badge badge-info text-white">New</span>` : "";
+      const newBadge = item.isNew ? `<span class="nav-badge-new">New</span>` : "";
       html += `<li><a href="${item.href}" class="${isActive ? "active" : ""}">${item.label}${newBadge}</a></li>`;
     }
   }

@@ -245,3 +245,101 @@ main article p.opacity-70 {
 .manual .faq .a { padding-left: 1.9rem; opacity: 0.8; line-height: 1.55; }
 
 .pdf-download { font-weight: 600; color: rgb(220 38 38); }
+
+/* ---------- Search ---------- */
+
+.search-trigger {
+  border: 1px solid oklch(var(--bc) / 0.15);
+  min-height: 2.75rem;
+  height: 2.75rem;
+}
+.search-trigger-label { display: none; opacity: 0.75; }
+@media (min-width: 640px) {
+  .search-trigger { min-width: 15rem; justify-content: flex-start; }
+  .search-trigger-label { display: inline; margin-right: auto; }
+}
+.search-box { overflow: hidden; display: flex; flex-direction: column; max-height: min(80vh, 40rem); }
+.search-field {
+  display: flex; align-items: center; gap: 0.6rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid oklch(var(--bc) / 0.12);
+}
+.search-field:focus-within { box-shadow: inset 0 -2px 0 rgb(220 38 38); }
+.search-field input { flex: 1; min-width: 0; background: transparent; outline: none; font-size: 1rem; padding: 0.35rem 0; }
+.search-field input::-webkit-search-cancel-button { cursor: pointer; }
+.search-status { font-size: 0.75rem; opacity: 0.65; padding: 0.5rem 1rem 0; min-height: 1.5rem; }
+.search-results { overflow-y: auto; padding: 0.25rem 0.5rem 0.75rem; flex: 1; }
+.search-results [role="option"] a {
+  display: block; padding: 0.6rem 0.75rem; border-radius: 0.6rem;
+  border-left: 3px solid transparent;
+}
+.search-results [role="option"][aria-selected="true"] a {
+  background: rgb(220 38 38 / 0.08);
+  border-left-color: rgb(220 38 38);
+}
+.search-results .sr-path { display: block; font-size: 0.72rem; opacity: 0.65; }
+.search-results .sr-title { display: block; font-weight: 600; margin: 0.1rem 0; }
+.search-results .sr-text { display: block; font-size: 0.85rem; opacity: 0.8; line-height: 1.45; }
+.search-results mark { background: rgb(255 167 41 / 0.4); color: inherit; border-radius: 0.15rem; padding: 0 0.1rem; }
+.search-hint, .search-empty { padding: 1rem 0.75rem; font-size: 0.9rem; }
+.search-foot {
+  display: none; gap: 1rem; padding: 0.5rem 1rem; font-size: 0.72rem; opacity: 0.7;
+  border-top: 1px solid oklch(var(--bc) / 0.12);
+}
+@media (min-width: 640px) { .search-foot { display: flex; } }
+
+/* ---------- On this page ---------- */
+
+.anchor-target { scroll-margin-top: 5rem; }
+.page-toc { display: none; }
+.page-toc-inline {
+  margin: -1rem 0 2rem;
+  border: 1px solid oklch(var(--bc) / 0.12);
+  border-radius: 0.75rem;
+  background: oklch(var(--b1));
+  font-size: 0.9rem;
+}
+.page-toc-inline summary { cursor: pointer; padding: 0.75rem 1rem; font-weight: 600; min-height: 2.75rem; }
+.page-toc-inline ul { padding: 0 1rem 0.75rem 1.25rem; display: grid; gap: 0.1rem; }
+.page-toc-inline a { display: block; padding: 0.3rem 0; }
+.page-toc-inline a:hover { color: rgb(220 38 38); }
+@media (min-width: 1280px) {
+  .page-toc-inline { display: none; }
+  body.has-toc .page-toc {
+    display: block; position: fixed; top: 5.5rem; right: 1.5rem; width: 14rem;
+    max-height: calc(100vh - 7rem); overflow-y: auto; font-size: 0.85rem;
+  }
+  body.has-toc main { margin-left: auto !important; margin-right: 17rem !important; }
+  .page-toc-title { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.6; margin-bottom: 0.5rem; }
+  .page-toc ul { border-left: 1px solid oklch(var(--bc) / 0.12); }
+  .page-toc a { display: block; padding: 0.3rem 0 0.3rem 0.85rem; margin-left: -1px; border-left: 2px solid transparent; opacity: 0.75; line-height: 1.35; }
+  .page-toc a:hover { opacity: 1; }
+  .page-toc a[aria-current="true"] { opacity: 1; color: rgb(220 38 38); border-left-color: rgb(220 38 38); font-weight: 600; }
+}
+
+/* ---------- Previous / next ---------- */
+
+.page-nav-footer {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+  margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid oklch(var(--bc) / 0.12);
+}
+.pager {
+  display: flex; flex-direction: column; gap: 0.15rem; padding: 0.85rem 1rem;
+  border: 1px solid oklch(var(--bc) / 0.15); border-radius: 0.75rem; background: oklch(var(--b1));
+  transition: border-color 0.15s ease;
+}
+.pager:hover { border-color: rgb(220 38 38 / 0.6); }
+.pager.next { text-align: right; grid-column: 2; }
+.pager-dir { font-size: 0.75rem; opacity: 0.65; }
+.pager.prev .pager-dir::before { content: "← "; }
+.pager.next .pager-dir::after { content: " →"; }
+.pager-label { font-weight: 600; color: rgb(220 38 38); }
+
+/* ---------- Focus ---------- */
+
+a:focus-visible, button:focus-visible, summary:focus-visible, .btn:focus-visible {
+  outline: 2px solid rgb(220 38 38);
+  outline-offset: 2px;
+}
+
+#sidebar-nav .nav-badge-new { justify-self: end; width: fit-content; margin-left: 0.5rem; }

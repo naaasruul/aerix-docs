@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <base href="../" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grading, Tracker &amp; Reminders &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="index.html">Instructor</a></li><li>Grading, Tracker &amp; Reminders</li></ul></div>
+        <span class="badge badge-secondary badge-outline mb-3">Phase 2 &middot; Instructor</span>
+        <h1 class="text-3xl font-bold mb-2">Grading, Tracker &amp; Reminders</h1>
+        <p class="opacity-70 mb-8">Where grading happens, how to grade one submission or many at once, and how the Submission Tracker shows who still has work missing so you can remind them in one click.</p>
+
+        <article class="space-y-10 manual">
+<section id="grading-at-a-glance-where-things-live"><h2 class="text-xl font-semibold mb-3">Grading at a glance: where things live</h2><div class="overflow-x-auto mb-5"><table class="table table-sm m-tbl "><thead><tr><th>I want to...</th><th>Go to</th></tr></thead><tbody><tr><td>Grade one student's assignment</td><td><b>Assignments</b> → <b>View Submissions</b> → eye icon</td></tr><tr><td>Give many students the same grade at once</td><td><b>Assignments</b> → <b>View Submissions</b> → tick rows → bulk bar</td></tr><tr><td>See who has not submitted</td><td><b>Assignments</b> → <b>Submission tracker</b></td></tr><tr><td>Remind late students</td><td><b>Submission tracker</b> → <b>Remind</b></td></tr><tr><td>Check quiz scores</td><td><b>Quiz Attempts</b> → <b>View Attempts</b></td></tr><tr><td>Open or close the final exam</td><td><b>My Courses</b> → <b>Access Rules</b> → <b>Open exam</b></td></tr></tbody></table></div></section><section id="assignments-and-grading"><h2 class="text-xl font-semibold mb-3">Assignments and grading</h2><figure class="doc-shot m-fig mb-6" style="max-width:585px"><div class="m-shot"><img src="assets/img/manual/i07_assignments.jpg" alt="Assignments: totals at the top and one card per assignment." loading="lazy"></div><figcaption>Assignments: totals at the top and one card per assignment.</figcaption></figure><p class="opacity-80 mb-3 leading-relaxed">The top cards count all your <b>Assignments</b>, <b>Total Submissions</b>, submissions <b>Pending Review</b> and <b>Graded</b>. Filter by course, then click <b>View Submissions</b> on an assignment card. The <b>Submission tracker</b> button at the top opens the tracker (see <a class="link link-primary" href="instructor/grading-tracker.html#submission-tracker-and-reminders">Submission Tracker</a>).</p><h3 class="text-lg font-semibold mt-8 mb-2">Reviewing submissions</h3><figure class="doc-shot m-fig mb-6" style="max-width:450px"><div class="m-shot"><img src="assets/img/manual/i09_assignment_show.jpg" alt="Submissions for one assignment, with two rows ticked to show the bulk grading bar." loading="lazy"><span class="mk" style="left:1.40%;top:71.66%">1</span><span class="mk" style="left:1.40%;top:63.57%">2</span><span class="mk" style="left:49.63%;top:54.07%">3</span><span class="mk" style="left:1.40%;top:88.78%">4</span></div><figcaption>Submissions for one assignment, with two rows ticked to show the bulk grading bar.</figcaption></figure><ol class="m-steps"><li><span class="m-dot">1</span><div>The tick-box in the header selects every submission on the page.</div></li><li><span class="m-dot">2</span><div>When one or more rows are ticked, the bulk bar appears. Choose a <b>Status</b> (Graded, Returned or Pending), a <b>Grade</b>, and optional shared feedback, then apply it to every selected submission at once.</div></li><li><span class="m-dot">3</span><div>Filter by <b>Status</b> or search by student name, then click <b>Apply Filters</b>.</div></li><li><span class="m-dot">4</span><div>Tick individual rows to include them in a bulk action, or click the eye icon on a row to grade it on its own.</div></li></ol><div class="m-callout note"><div class="ct">Blank submissions</div><div class="cb">A submission with no text and no files is labelled <b>Nothing submitted</b>. Bulk grading skips blank submissions and warns you which students were skipped, so nobody receives a grade for empty work by accident.</div></div><h3 class="text-lg font-semibold mt-8 mb-2">Grading one submission</h3><figure class="doc-shot m-fig mb-6" style="max-width:557px"><div class="m-shot"><img src="assets/img/manual/i10_submission.jpg" alt="Review Submission: the student&#x27;s work on the left, grading on the right." loading="lazy"><span class="mk" style="left:71.46%;top:30.68%">1</span><span class="mk" style="left:61.16%;top:61.96%">2</span><span class="mk" style="left:61.16%;top:72.62%">3</span><span class="mk" style="left:80.45%;top:93.16%">4</span></div><figcaption>Review Submission: the student's work on the left, grading on the right.</figcaption></figure><ol class="m-steps"><li><span class="m-dot">1</span><div><b>Status</b>: <b>Graded</b> when you are done, <b>Returned</b> to send it back for changes (the student can resubmit), or <b>Pending</b>.</div></li><li><span class="m-dot">2</span><div><b>Grade (%)</b>: a value from 0 to 100.</div></li><li><span class="m-dot">3</span><div><b>Feedback</b>: notes the student will read with their grade.</div></li><li><span class="m-dot">4</span><div><b>Save Updates</b> saves and notifies the student.</div></li></ol></section><section id="submission-tracker-and-reminders"><h2 class="text-xl font-semibold mb-3">Submission tracker and reminders</h2><p class="opacity-80 mb-3 leading-relaxed">The tracker answers one question quickly: <b>who still has work missing?</b> It shows every student in a course against every assignment as a grid.</p><figure class="doc-shot m-fig mb-6" style="max-width:536px"><div class="m-shot"><img src="assets/img/manual/i08b_tracker_grid.jpg" alt="The Submission Tracker for one course." loading="lazy"><span class="mk" style="left:1.85%;top:15.72%">1</span><span class="mk" style="left:48.80%;top:15.72%">2</span><span class="mk" style="left:70.71%;top:23.86%">3</span><span class="mk" style="left:1.40%;top:36.03%">4</span><span class="mk" style="left:26.25%;top:54.70%">5</span></div><figcaption>The Submission Tracker for one course.</figcaption></figure><ol class="m-steps"><li><span class="m-dot">1</span><div>Choose a <b>Course</b>. The grid loads straight away.</div></li><li><span class="m-dot">2</span><div>Choose a <b>Cohort</b> to see one class only, and optionally one <b>Topic</b>. You can also search for a student and sort by name or by most missing.</div></li><li><span class="m-dot">3</span><div>Tick <b>Missing work only</b> to hide students who have submitted everything.</div></li><li><span class="m-dot">4</span><div><b>Remind ... students with missing work</b> sends every student with missing work an in-app notification and an email in one go.</div></li><li><span class="m-dot">5</span><div>The bell on a row reminds just that student.</div></li></ol><div class="overflow-x-auto mb-5"><table class="table table-sm m-tbl narrow"><thead><tr><th>Symbol</th><th>Meaning</th></tr></thead><tbody><tr><td><span class="sym r">✕</span></td><td>Not submitted</td></tr><tr><td><span class="sym r">▯</span></td><td>Submitted blank (counted as missing)</td></tr><tr><td><span class="sym a">⌛</span></td><td>Waiting for your review</td></tr><tr><td><span class="sym g">✓ 86</span></td><td>Graded, with the grade</td></tr><tr><td><span class="sym b">↺</span></td><td>Returned to the student</td></tr><tr><td><span class="sym a">🔔</span></td><td>Already reminded recently</td></tr></tbody></table></div><p class="opacity-80 mb-3 leading-relaxed">The summary cards above the grid count the students, how many <b>Have missing work</b>, how many <b>Submitted everything</b>, the total <b>Missing submissions</b>, how many are <b>Waiting for review</b> and how many were <b>Submitted blank</b>.</p><div class="m-callout note"><div class="ct">No double reminders</div><div class="cb">Anyone reminded in the last 12 hours is skipped automatically, so pressing Remind twice will not spam students.</div></div></section><section id="quizzes-and-exam-results"><h2 class="text-xl font-semibold mb-3">Quizzes and exam results</h2><figure class="doc-shot m-fig mb-6" style="max-width:506px"><div class="m-shot"><img src="assets/img/manual/i11_quizzes.jpg" alt="Quiz Attempts: one card per quiz with attempts and pass rate." loading="lazy"></div><figcaption>Quiz Attempts: one card per quiz with attempts and pass rate.</figcaption></figure><p class="opacity-80 mb-3 leading-relaxed">Each quiz card shows the number of <b>Attempts</b>, how many <b>Passed</b>, the <b>Passing Score</b> and the <b>Pass Rate</b>. Click <b>View Attempts</b> to see every attempt with the student, score, result, time taken and start and finish times. Filter by <b>Passed</b> or <b>Failed</b>. Quiz results are marked automatically; there is nothing to grade.</p></section><section id="checklist-running-a-class"><h2 class="text-xl font-semibold mb-3">Checklist: running a class</h2><div class="check"><ol class="m-steps"><li><span class="m-dot">1</span><div>Course is <b>Published</b> and you have previewed it as a student.</div></li><li><span class="m-dot">2</span><div>Create a cohort for the intake and send its <b>join link</b> to participants.</div></li><li><span class="m-dot">3</span><div>On the day: <b>Lock enrollment</b>, then <b>Generate PIN</b> for walk-ins.</div></li><li><span class="m-dot">4</span><div>Teach. Students complete lessons, quizzes and assignments in order.</div></li><li><span class="m-dot">5</span><div>When it is time, <b>Open exam</b>. Close it when the session ends.</div></li><li><span class="m-dot">6</span><div>Grade submissions (use bulk grading for identical marks).</div></li><li><span class="m-dot">7</span><div>Open the <b>Submission tracker</b>, filter by cohort and remind anyone with missing work.</div></li><li><span class="m-dot">8</span><div>Students who finish every item and pass the exam get their certificate automatically.</div></li></ol></div></section>
+        </article>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+</body>
+</html>

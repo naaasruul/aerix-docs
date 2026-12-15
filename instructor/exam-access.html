@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <base href="../" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Final Exam, PIN &amp; Access Rules &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="index.html">Instructor</a></li><li>Final Exam, PIN &amp; Access Rules</li></ul></div>
+        <span class="badge badge-secondary badge-outline mb-3">Phase 2 &middot; Instructor</span>
+        <h1 class="text-3xl font-bold mb-2">Final Exam, PIN &amp; Access Rules</h1>
+        <p class="opacity-70 mb-8">How to add a final exam to a course, open and close it on the day, let a class join instantly with a Class PIN, and restrict who can open a course and when.</p>
+
+        <article class="space-y-10 manual">
+<section id="final-exam"><h2 class="text-xl font-semibold mb-3">The final exam</h2><p class="opacity-80 mb-3 leading-relaxed">The final exam is the last item of the course and the gate to the certificate. A student only completes the course, and receives a certificate, after finishing every item and passing the exam.</p><div class="overflow-x-auto mb-5"><table class="table table-sm m-tbl "><thead><tr><th>Exam setting</th><th>Meaning</th></tr></thead><tbody><tr><td><b>Exam Title</b> / <b>Description</b></td><td>What students see before they start, for example <i>Final Certification Exam</i>.</td></tr><tr><td><b>Passing Score (%)</b></td><td>The minimum score needed to pass.</td></tr><tr><td><b>Time Limit (minutes)</b></td><td>Leave blank for no time limit. A countdown is shown to students when set.</td></tr><tr><td><b>Max Attempts</b></td><td>How many tries each student gets. Leave blank for unlimited attempts.</td></tr><tr><td><b>Questions</b></td><td>Added with <b>Add Question</b>, the same way as quiz questions.</td></tr></tbody></table></div><div class="m-callout warn"><div class="ct">Students can only sit the exam while it is open</div><div class="cb">A new exam starts <b>closed</b>. Open it from <b>Access Rules</b> when the exam session begins, and close it again when the session ends (see <a class="link link-primary" href="instructor/exam-access.html">Final Exam, PIN &amp; Access Rules</a>). If every option of a question is not filled in, the builder tells you which question and option is blank when you save.</div></div></section><section id="access"><h2 class="text-xl font-semibold mb-3">Controlling access: visibility, exam, PIN and rules</h2><p class="opacity-80 mb-3 leading-relaxed">Open <b>My Courses</b>, use the arrow on a course card and choose <b>Access Rules</b>. This one page holds every control for who can see and join the course, and when.</p><figure class="doc-shot m-fig mb-6" style="max-width:526px"><div class="m-shot"><img src="assets/img/manual/i05_access_rules.jpg" alt="Access Rules page: visibility, final exam switch and class PIN." loading="lazy"><span class="mk" style="left:1.85%;top:37.65%">1</span><span class="mk" style="left:22.57%;top:37.65%">2</span><span class="mk" style="left:1.85%;top:54.26%">3</span><span class="mk" style="left:1.85%;top:72.78%">4</span><span class="mk" style="left:49.91%;top:76.00%">5</span></div><figcaption>Access Rules page: visibility, final exam switch and class PIN.</figcaption></figure><ol class="m-steps"><li><span class="m-dot">1</span><div><b>Hide from public listings</b> removes the course from the catalogue. Students who are already enrolled keep their access.</div></li><li><span class="m-dot">2</span><div><b>Lock enrollment</b> stops new students from enrolling. Current students are not affected. The badges next to the buttons show the current state, such as <b>PUBLICLY LISTED</b> and <b>ENROLLMENT OPEN</b>.</div></li><li><span class="m-dot">3</span><div><b>Open exam</b> lets students start the final exam. The badge changes from <b>EXAM CLOSED</b> to open; click again to close it after the session.</div></li><li><span class="m-dot">4</span><div><b>Valid for (minutes)</b> and optional <b>Max uses</b> set how long a class PIN works and how many students can use it.</div></li><li><span class="m-dot">5</span><div><b>Generate PIN</b> creates a short numeric PIN. Read it out or show it on screen during a live session.</div></li></ol><h3 class="text-lg font-semibold mt-8 mb-2">Class Self-Enroll PIN</h3><p class="opacity-80 mb-3 leading-relaxed">A PIN is the quickest way to get a room full of people into a course. Students choose <b>Class PIN</b> in their menu, type the number and are enrolled instantly. A PIN <b>bypasses cohort restrictions and enrollment locks</b>, so it works even when enrollment is locked, and it expires automatically. The table lists every PIN with its expiry time, how many times it was used and its status. Use the deactivate action to stop a PIN early.</p><div class="m-callout tip"><div class="ct">Running a live class</div><div class="cb">Lock enrollment so strangers cannot join, then generate a PIN valid for 10 to 15 minutes at the start of the session. Everyone in the room joins with the PIN; nobody else can.</div></div><h3 class="text-lg font-semibold mt-8 mb-2">Access rules</h3><p class="opacity-80 mb-3 leading-relaxed">Rules restrict a course further, by audience and by date. <b>With no rules, any enrolled student has access as usual.</b> Add a rule when you need a class to open or close on a schedule, or only for one cohort.</p><figure class="doc-shot m-fig mb-6" style="max-width:820px"><div class="m-shot"><img src="assets/img/manual/i05b_rules_form.jpg" alt="The form for adding an access rule." loading="lazy"><span class="mk" style="left:1.85%;top:26.19%">1</span><span class="mk" style="left:1.85%;top:66.92%">2</span><span class="mk" style="left:49.54%;top:61.75%">3</span><span class="mk" style="left:65.43%;top:66.92%">4</span></div><figcaption>The form for adding an access rule.</figcaption></figure><div class="overflow-x-auto mb-5"><table class="table table-sm m-tbl fields"><thead><tr><th>Field / control</th><th>What it does</th></tr></thead><tbody><tr><td><b>Audience</b></td><td><b>All Enrolled Students</b>, a <b>Specific Cohort</b>, or an <b>Individual Student</b> (by email).</td></tr><tr><td><b>Opens On / Closes On</b></td><td>Optional date and time window. Outside it, matching students cannot open the course.</td></tr><tr><td><b>Drip (days after enrollment)</b></td><td>Optional. Access opens this many days after each student enrols.</td></tr><tr><td><b>Priority</b></td><td>Decides which rule wins when two rules overlap.</td></tr><tr><td><b>Enable / Disable / Delete</b></td><td>Switch a rule off temporarily, or remove it.</td></tr></tbody></table></div></section>
+        </article>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+</body>
+</html>

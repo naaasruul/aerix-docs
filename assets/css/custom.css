@@ -181,3 +181,67 @@ main > p.opacity-70:first-of-type,
 main article p.opacity-70 {
   max-width: 68ch;
 }
+
+/* ---------- Pages generated from the PDF user manual ---------- */
+
+.manual .m-fig { margin-left: auto; margin-right: auto; }
+.manual .m-shot { position: relative; }
+.manual .mk {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 1.45rem;
+  height: 1.45rem;
+  border-radius: 999px;
+  background: #ffa729;
+  color: #1b1b1b;
+  font: 700 0.75rem/1.25rem ui-sans-serif, system-ui, sans-serif;
+  text-align: center;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.35);
+  pointer-events: none;
+}
+.manual .m-pair { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start; }
+.manual .m-bul { list-style: disc; padding-left: 1.25rem; margin: 0.25rem 0 1rem; line-height: 1.6; }
+.manual .m-bul li { margin-bottom: 0.35rem; }
+.manual .m-bul li::marker { color: rgb(220 38 38); }
+.manual .m-steps { list-style: none; padding: 0; margin: 0.5rem 0 1.25rem; }
+.manual .m-steps li { display: flex; gap: 0.75rem; margin-bottom: 0.6rem; line-height: 1.55; }
+.manual .m-dot {
+  flex: none; width: 1.5rem; height: 1.5rem; border-radius: 999px;
+  background: #ffa729; color: #1b1b1b; font-weight: 700; font-size: 0.78rem;
+  display: inline-flex; align-items: center; justify-content: center; margin-top: 0.05rem;
+}
+.manual .m-callout { border-left: 4px solid #ffa729; background: rgb(255 167 41 / 0.1); padding: 0.8rem 1rem; margin: 0.75rem 0 1.25rem; border-radius: 0 0.6rem 0.6rem 0; line-height: 1.55; }
+.manual .m-callout .ct { font-weight: 650; color: #a86200; margin-bottom: 0.2rem; }
+.manual .m-callout.warn { border-color: rgb(220 38 38); background: rgb(220 38 38 / 0.07); }
+.manual .m-callout.warn .ct { color: rgb(185 28 28); }
+.manual .m-callout.note { border-color: #1e6b9e; background: rgb(30 107 158 / 0.08); }
+.manual .m-callout.note .ct { color: #1e6b9e; }
+[data-theme="dark"] .manual .m-callout .ct { color: #ffb84d; }
+[data-theme="dark"] .manual .m-callout.note .ct { color: #7cc0ee; }
+[data-theme="dark"] .manual .m-callout.warn .ct { color: #f87171; }
+.manual .m-tbl th { text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.06em; }
+.manual .m-tbl td { vertical-align: top; line-height: 1.5; }
+.manual .m-tbl.fields td:first-child { width: 32%; }
+.manual .m-tbl b { font-weight: 650; }
+.manual .m-flow { margin: 0.75rem 0 1.25rem; }
+.manual .m-flow .flow-t { font-weight: 600; font-size: 0.8rem; color: rgb(185 28 28); margin-bottom: 0.4rem; }
+.manual .m-flow .chips { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.manual .m-flow .chip { border: 1px solid oklch(var(--bc) / 0.2); border-radius: 0.4rem; padding: 0.25rem 0.6rem; font-size: 0.8rem; }
+.manual .m-flow .chip.hot { background: #b3121c; color: #fff; border-color: #b3121c; font-weight: 600; }
+.manual .m-flow .arr { opacity: 0.5; }
+.manual .m-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1rem; margin: 0.75rem 0 1.25rem; }
+.manual .m-stats .sv { font-size: 1.6rem; font-weight: 700; color: rgb(185 28 28); }
+.manual .m-stats .sl { font-size: 0.8rem; opacity: 0.7; }
+.manual .check { border: 1px solid oklch(var(--bc) / 0.15); border-radius: 0.75rem; padding: 1rem 1rem 0.25rem; background: oklch(var(--b1)); }
+.manual .sym { display: inline-block; min-width: 2rem; text-align: center; border-radius: 0.75rem; padding: 0.05rem 0.5rem; font-weight: 600; font-size: 0.8rem; }
+.manual .sym.r { background: #fdecec; color: #c0262d; }
+.manual .sym.a { background: #fff4e0; color: #b56a00; }
+.manual .sym.g { background: #e6f6ec; color: #187a3c; }
+.manual .sym.b { background: #e8f0fb; color: #2a62b0; }
+.manual .faq .qa { border-bottom: 1px solid oklch(var(--bc) / 0.1); padding: 0.75rem 0; }
+.manual .faq .q { font-weight: 600; padding-left: 1.9rem; position: relative; margin-bottom: 0.2rem; }
+.manual .faq .q::before { content: "Q"; position: absolute; left: 0; top: 0.05rem; width: 1.3rem; height: 1.3rem; border-radius: 0.3rem; background: rgb(220 38 38); color: #fff; font-size: 0.75rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.manual .faq .a { padding-left: 1.9rem; opacity: 0.8; line-height: 1.55; }
+
+.pdf-download { font-weight: 600; color: rgb(220 38 38); }

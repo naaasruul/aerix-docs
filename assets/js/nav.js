@@ -8,6 +8,7 @@ const AERIX_NAV = [
       { href: "index.html", label: "Overview" },
       { href: "getting-started/roles-and-access.html", label: "Roles & Access" },
       { href: "getting-started/registration-login.html", label: "Registration & Sign In" },
+      { href: "help/faq.html", label: "FAQ & Troubleshooting", isNew: true },
     ],
   },
   {
@@ -16,6 +17,8 @@ const AERIX_NAV = [
     items: [
       { href: "student/dashboard.html", label: "Dashboard & Navigation" },
       { href: "student/courses.html", label: "My Courses & Course Player" },
+      { href: "student/joining.html", label: "Joining with a PIN or Join Link", isNew: true },
+      { href: "student/exam-documents.html", label: "Final Exam & Documents", isNew: true },
       { href: "student/assignments.html", label: "Assignments" },
       { href: "student/quizzes.html", label: "Quiz Attempts" },
       { href: "student/certificates.html", label: "Certificates", isNew: true },
@@ -34,8 +37,12 @@ const AERIX_NAV = [
     items: [
       { href: "instructor/dashboard.html", label: "Dashboard & Onboarding" },
       { href: "instructor/courses.html", label: "Course Builder" },
-      { href: "instructor/students.html", label: "Students & Cohorts" },
+      { href: "instructor/materials-documents.html", label: "Course Materials & Documents", isNew: true },
+      { href: "instructor/exam-access.html", label: "Final Exam, PIN & Access Rules", isNew: true },
+      { href: "instructor/students.html", label: "Students" },
+      { href: "instructor/cohorts.html", label: "Cohorts & Join Links", isNew: true },
       { href: "instructor/assignments-quizzes.html", label: "Assignments & Quizzes" },
+      { href: "instructor/grading-tracker.html", label: "Grading, Tracker & Reminders", isNew: true },
       { href: "instructor/events.html", label: "Event Builder & Bookings" },
       { href: "instructor/analytics-reviews.html", label: "Analytics & Reviews" },
       { href: "instructor/earnings.html", label: "Earnings & Withdrawals" },
@@ -51,6 +58,7 @@ const AERIX_NAV = [
       { href: "admin/dashboard.html", label: "Dashboard" },
       { href: "admin/users.html", label: "Instructors, Students & Users" },
       { href: "admin/courses.html", label: "Courses & Bundles", isNew: true },
+      { href: "admin/clone-ai-feedback.html", label: "Course Cloning, AI & Feedback", isNew: true },
       { href: "admin/enrollments-payments.html", label: "Enrollments & Payments" },
       { href: "admin/reviews-certificates.html", label: "Reviews & Certificates" },
       { href: "admin/events.html", label: "Event Management" },
@@ -67,7 +75,7 @@ function renderSidebar() {
   if (!root) return;
 
   const current = window.location.pathname.replace(/\/+$/, "");
-  let html = "";
+  let html = `<li class="mb-2"><a href="assets/AERIX-LMS-User-Manual.pdf" download class="pdf-download"><svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>Download PDF manual</a></li>`;
 
   for (const section of AERIX_NAV) {
     const badgeClass = section.badge ? `phase-badge-${section.badge}` : "";

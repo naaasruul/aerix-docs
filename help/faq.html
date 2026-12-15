@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="corporate">
+<head>
+  <base href="../" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ &amp; Troubleshooting &middot; AERIX LMS User Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/custom.css" />
+</head>
+<body class="min-h-screen bg-base-200">
+  <div class="drawer lg:drawer-open">
+    <input id="drawer-toggle" type="checkbox" class="drawer-toggle" />
+
+    <div class="drawer-content flex flex-col">
+      <div class="navbar bg-base-100 border-b border-base-300 sticky top-0 z-30 px-4 lg:px-6">
+        <div class="flex-none lg:hidden">
+          <label for="drawer-toggle" class="btn btn-square btn-ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </label>
+        </div>
+        <div class="flex-1">
+          <span class="font-bold text-lg tracking-tight">AERIX <span class="text-red-600">LMS</span></span>
+          <span class="hidden sm:inline text-sm opacity-60 ml-2">User Guide &amp; System Documentation</span>
+        </div>
+        <div class="flex-none">
+          <label class="swap swap-rotate btn btn-ghost btn-circle">
+            <input type="checkbox" id="theme-toggle" />
+            <svg class="swap-off h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-1.7l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Z"/></svg>
+            <svg class="swap-on h-5 w-5 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Z"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <main class="max-w-4xl mx-auto w-full px-6 py-10">
+        <div class="breadcrumbs text-sm mb-2"><ul><li><a href="index.html">Help</a></li><li>FAQ &amp; Troubleshooting</li></ul></div>
+        <span class="badge badge-warning badge-outline mb-3">Help</span>
+        <h1 class="text-3xl font-bold mb-2">FAQ &amp; Troubleshooting</h1>
+        <p class="opacity-70 mb-8">Answers to the questions trainers, learners and administrators ask most often, with links to the page that has the full steps.</p>
+
+        <article class="space-y-10 manual">
+<section id="signing-in-and-accounts"><h2 class="text-xl font-semibold mb-3">Signing in and accounts</h2><div class="faq"><div class="qa"><div class="q">I cannot sign in. It says my email is not verified.</div><div class="a">A new verification email has just been sent. Open it and click the link, then sign in again. Check your spam folder. An administrator can also help from the user's profile.</div></div><div class="qa"><div class="q">I forgot my password.</div><div class="a">Click <b>Forgot Password?</b> on the sign-in page and follow the email. An administrator can also set a new password from the user's edit page.</div></div><div class="qa"><div class="q">I applied as an instructor but only see "Application Under Review".</div><div class="a">An administrator has not approved your application yet. If it says <b>Application Rejected</b>, the reason is shown on the same screen.</div></div><div class="qa"><div class="q">How do I change my name, photo or email?</div><div class="a">Open <b>Settings</b> → <b>Profile Information</b> and click <b>Save Changes</b>.</div></div></div></section><section id="for-instructors"><h2 class="text-xl font-semibold mb-3">For instructors</h2><div class="faq"><div class="qa"><div class="q">My course still says Pending Approval.</div><div class="a">An administrator must review and approve every published course. You will get a notification when it is approved or rejected (see <a class="link link-primary" href="instructor/courses.html">Course Builder</a>).</div></div><div class="qa"><div class="q">Students say they cannot find my course.</div><div class="a">Check <b>Access Rules</b>: the course may be hidden from public listings or enrollment may be locked. Also check that it is <b>Published</b>, not Draft or Pending (see <a class="link link-primary" href="instructor/exam-access.html">Final Exam, PIN &amp; Access Rules</a>).</div></div><div class="qa"><div class="q">How do I get a whole class into my course quickly?</div><div class="a">Generate a <b>Class PIN</b> on the Access Rules page and show it in class, or send the cohort's <b>join link</b> beforehand (see <a class="link link-primary" href="instructor/exam-access.html">Final Exam, PIN &amp; Access Rules</a> and <a class="link link-primary" href="instructor/cohorts.html">Cohorts &amp; Join Links</a>).</div></div><div class="qa"><div class="q">A student says the PIN does not work.</div><div class="a">PINs expire after the minutes you set and can have a maximum number of uses. Check the PIN table for <b>EXPIRED</b> and generate a new one.</div></div><div class="qa"><div class="q">Students cannot start the final exam.</div><div class="a">The exam is closed by default. Click <b>Open exam</b> on the Access Rules page. Students must also have completed every earlier item in the course.</div></div><div class="qa"><div class="q">A student finished the course but has no certificate.</div><div class="a">Certificates are issued only when every lesson, quiz and assignment is done and the final exam is passed. Open the student in <b>Students</b> to see their progress, or check the tracker for missing assignments.</div></div><div class="qa"><div class="q">A student used up all their exam attempts.</div><div class="a">Attempts are limited by <b>Max Attempts</b> in the course builder. Raise the limit in the course's exam settings, or ask an administrator for help.</div></div><div class="qa"><div class="q">How do I see who has not submitted an assignment?</div><div class="a">Open <b>Assignments</b> → <b>Submission tracker</b>, pick the course and cohort, and tick <b>Missing work only</b> (see <a class="link link-primary" href="instructor/grading-tracker.html#submission-tracker-and-reminders">Submission Tracker</a>).</div></div><div class="qa"><div class="q">Can I grade many submissions at once?</div><div class="a">Yes. Tick the submissions and use the bulk bar to set status, grade and shared feedback. Blank submissions are skipped (see <a class="link link-primary" href="instructor/grading-tracker.html">Grading, Tracker &amp; Reminders</a>).</div></div><div class="qa"><div class="q">My video upload is slow or fails.</div><div class="a">Uploads can be up to 200 MB but shorter, compressed videos work best, especially from a phone. Alternatively, upload the video to YouTube or Vimeo and paste the link.</div></div><div class="qa"><div class="q">My signature is tiny on the certificate.</div><div class="a">Use a landscape image about 600 × 200 px with the signature filling it and a transparent background (see <a class="link link-primary" href="instructor/courses.html">Course Builder</a>).</div></div><div class="qa"><div class="q">Where do I share forms and letters with students?</div><div class="a">Use <b>Documents</b> → <b>Upload Document</b> and choose which courses can see it (see <a class="link link-primary" href="instructor/materials-documents.html#documents">Documents</a>).</div></div><div class="qa"><div class="q">Why can I not request a withdrawal?</div><div class="a">Your available balance must reach the minimum withdrawal amount set by the administrator.</div></div></div></section><section id="for-students"><h2 class="text-xl font-semibold mb-3">For students</h2><div class="faq"><div class="qa"><div class="q">The next lesson is locked.</div><div class="a">Items open in order. Finish the current item first. For videos, watch to the end: <b>Mark as Complete</b> unlocks after about 95% of the video.</div></div><div class="qa"><div class="q">My course shows Pending Approval.</div><div class="a">Your enrollment or payment is still being checked. It opens automatically once approved.</div></div><div class="qa"><div class="q">I failed a quiz.</div><div class="a">Review your answers and click <b>Retake Quiz</b>. You need at least the passing score shown on the quiz.</div></div><div class="qa"><div class="q">My assignment was returned.</div><div class="a">Your trainer wants changes. Open the course, read the feedback and use the resubmission form.</div></div><div class="qa"><div class="q">How do I download my certificate?</div><div class="a">Go to <b>Certificates</b> and click <b>Download Certificate</b>. The QR code on it lets anyone verify it.</div></div><div class="qa"><div class="q">Can I use AERIX on my phone?</div><div class="a">Yes. Open it in your phone browser. Use <b>Install App</b> in the menu to add it to your home screen.</div></div></div></section><section id="for-administrators"><h2 class="text-xl font-semibold mb-3">For administrators</h2><div class="faq"><div class="qa"><div class="q">A bank-transfer payment is waiting.</div><div class="a">Open <b>Payments</b> → <b>Offline Pending</b>, check the receipt and approve or reject it (see <a class="link link-primary" href="admin/enrollments-payments.html">Enrollments &amp; Payments</a>).</div></div><div class="qa"><div class="q">Emails are not being sent.</div><div class="a">Check <b>Settings</b> → <b>SMTP Credentials</b> and <b>Email &amp; Notifications</b>, then look at <b>Error Logs</b>.</div></div><div class="qa"><div class="q">The AI Assistant replies with an error about the API key.</div><div class="a">Open <b>Settings</b> → <b>AI Configuration</b> and check the Gemini API key and model.</div></div><div class="qa"><div class="q">I need to see exactly what an instructor or student sees.</div><div class="a">Use <b>Login as Instructor</b> or <b>Login as Student</b>, then <b>Return to Admin Dashboard</b> when done (see <a class="link link-primary" href="admin/users.html">Instructors, Students &amp; Users</a>).</div></div><div class="qa"><div class="q">I changed a setting but nothing happened.</div><div class="a">Open <b>System Maintenance</b> → <b>Cache Management</b> and clear the cache.</div></div></div><div class="m-callout note"><div class="ct">Still stuck?</div><div class="cb">Use <b>Send Feedback</b> from any page and attach a screenshot. Describe what you clicked and what you expected to happen. The AERIX team tracks every report.</div></div></section><section id="glossary"><h2 class="text-xl font-semibold mb-3">Glossary</h2><div class="overflow-x-auto mb-5"><table class="table table-sm m-tbl "><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td><b>Topic</b></td><td>A chapter of a course, holding lessons, quizzes and assignments.</td></tr><tr><td><b>Final exam</b></td><td>The last item of a course. It must be passed to complete the course and receive the certificate. It opens and closes on the instructor's command.</td></tr><tr><td><b>Cohort</b></td><td>A class group of students, such as one intake. Used by the tracker and by access rules.</td></tr><tr><td><b>Join link</b></td><td>A link that adds whoever signs up or signs in through it to a cohort.</td></tr><tr><td><b>Class PIN</b></td><td>A short number that enrols a student in a course instantly. It expires after a set time.</td></tr><tr><td><b>Access rule</b></td><td>An optional restriction on who can open a course and when.</td></tr><tr><td><b>Lock enrollment</b></td><td>Stops new students joining a course. Existing students keep access.</td></tr><tr><td><b>Returned</b></td><td>An assignment sent back to the student for changes.</td></tr><tr><td><b>Submission tracker</b></td><td>The grid of students against assignments that shows missing work.</td></tr><tr><td><b>Points</b></td><td>Rewards earned for learning activity, spent in the catalogue or shop (100 points = RM 1 in the shop).</td></tr><tr><td><b>Login as</b></td><td>An administrator viewing AERIX as a specific instructor or student.</td></tr></tbody></table></div></section>
+        </article>
+      </main>
+
+      <footer class="footer footer-center p-6 text-sm opacity-60 border-t border-base-300 bg-base-100">
+        <p>AERIX Training Center Sdn. Bhd. &mdash; Internal Documentation &middot; Not for external distribution</p>
+      </footer>
+    </div>
+
+    <div class="drawer-side z-40">
+      <label for="drawer-toggle" class="drawer-overlay"></label>
+      <aside class="bg-base-100 w-72 min-h-full border-r border-base-300">
+        <div class="p-4 border-b border-base-300">
+          <span class="font-bold text-lg">AERIX <span class="text-red-600">LMS</span></span>
+          <div class="text-xs opacity-60">Documentation</div>
+        </div>
+        <ul class="menu p-3 gap-0.5" id="sidebar-nav"></ul>
+      </aside>
+    </div>
+  </div>
+
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+</body>
+</html>
